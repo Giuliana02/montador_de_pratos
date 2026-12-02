@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Meu prato · Montador de Pratos{% endblock %}
+{% block content %}
+<section class="largura bloco">
+  <h1 class="titulo-pagina">Meu prato</h1>
+  {% if plate['items'] %}
+    {% include "_plate_summary.html" %}
+    <form method="post" action="{{ url_for('plate_clear') }}">
+      <button class="link" type="submit">Esvaziar o prato</button>
+    </form>
+  {% else %}
+    <p class="lead">Seu prato está vazio. Comece pelas <a href="{{ url_for('categories') }}">categorias</a> ou pela <a href="{{ url_for('find') }}">busca</a>.</p>
+  {% endif %}
+</section>
+{% endblock %}

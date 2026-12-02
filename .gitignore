@@ -1,0 +1,7 @@
+# tudo que nao sobe pro git
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/

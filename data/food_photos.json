@@ -1,0 +1,2957 @@
+{
+ "1": {
+  "name": "Arroz, integral, cozido",
+  "photo": "https://images.unsplash.com/photo-1680137248876-6ad53db8caef?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "2": {
+  "name": "Arroz, integral, cru",
+  "photo": "https://images.unsplash.com/photo-1680137248876-6ad53db8caef?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "3": {
+  "name": "Arroz, tipo 1, cozido",
+  "photo": "https://images.unsplash.com/photo-1705147289789-6df2593f1b1e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "4": {
+  "name": "Arroz, tipo 1, cru",
+  "photo": "https://images.unsplash.com/photo-1705147289789-6df2593f1b1e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "5": {
+  "name": "Arroz, tipo 2, cozido",
+  "photo": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "6": {
+  "name": "Arroz, tipo 2, cru",
+  "photo": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "7": {
+  "name": "Aveia, flocos, crua",
+  "photo": "https://images.unsplash.com/photo-1614373532018-92a75430a0da?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "8": {
+  "name": "Biscoito, doce, maisena",
+  "photo": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "9": {
+  "name": "Biscoito, doce, recheado com chocolate",
+  "photo": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "10": {
+  "name": "Biscoito, doce, recheado com morango",
+  "photo": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "11": {
+  "name": "Biscoito, doce, wafer, recheado de chocolate",
+  "photo": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "12": {
+  "name": "Biscoito, doce, wafer, recheado de morango",
+  "photo": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "13": {
+  "name": "Biscoito, salgado, cream cracker",
+  "photo": "https://images.unsplash.com/photo-1615294209152-571969a7fbfe?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "14": {
+  "name": "Bolo, mistura para",
+  "photo": "https://images.unsplash.com/photo-1607662256021-751dc3939f2b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "15": {
+  "name": "Bolo, pronto, aipim",
+  "photo": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "16": {
+  "name": "Bolo, pronto, chocolate",
+  "photo": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "17": {
+  "name": "Bolo, pronto, coco",
+  "photo": "https://images.unsplash.com/photo-1716579899416-72375f69ada7?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "18": {
+  "name": "Bolo, pronto, milho",
+  "photo": "https://images.unsplash.com/photo-1664339031047-970bf639e43f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "19": {
+  "name": "Canjica, branca, crua",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Canjica_com_amendoim.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Canjica_com_amendoim.jpg"
+ },
+ "20": {
+  "name": "Canjica, com leite integral",
+  "photo": "https://images.unsplash.com/photo-1546531537-cb3a10f07557?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "21": {
+  "name": "Cereais, milho, flocos, com sal",
+  "photo": "https://images.unsplash.com/photo-1506368197720-c242fdaa44dc?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "22": {
+  "name": "Cereais, milho, flocos, sem sal",
+  "photo": "https://images.unsplash.com/photo-1506368197720-c242fdaa44dc?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "23": {
+  "name": "Cereais, mingau, milho, infantil",
+  "photo": "https://images.unsplash.com/photo-1498507297833-5373e346b4e0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "24": {
+  "name": "Cereais, mistura para vitamina, trigo, cevada e aveia",
+  "photo": "https://images.unsplash.com/photo-1693996046865-19217d179161?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "25": {
+  "name": "Cereal matinal, milho",
+  "photo": "https://images.unsplash.com/photo-1581559178851-b99664da71ba?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "26": {
+  "name": "Cereal matinal, milho, açúcar",
+  "photo": "https://images.unsplash.com/photo-1581559178851-b99664da71ba?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "27": {
+  "name": "Creme de arroz, pó",
+  "photo": "https://images.unsplash.com/photo-1590055619273-44b5b6ce52e8?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "28": {
+  "name": "Creme de milho, pó",
+  "photo": "https://images.unsplash.com/photo-1723321113703-40f2f309a024?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "29": {
+  "name": "Curau, milho verde",
+  "photo": "https://images.unsplash.com/photo-1723321113703-40f2f309a024?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "30": {
+  "name": "Curau, milho verde, mistura para",
+  "photo": "https://images.unsplash.com/photo-1723321113703-40f2f309a024?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "31": {
+  "name": "Farinha, de arroz, enriquecida",
+  "photo": "https://images.unsplash.com/photo-1627735483792-233bf632619b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "32": {
+  "name": "Farinha, de centeio, integral",
+  "photo": "https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "33": {
+  "name": "Farinha, de milho, amarela",
+  "photo": "https://images.unsplash.com/photo-1578652903016-b78571b87410?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "34": {
+  "name": "Farinha, de rosca",
+  "photo": "https://images.unsplash.com/photo-1584983085273-503dfa5a7ac3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "35": {
+  "name": "Farinha, de trigo",
+  "photo": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "36": {
+  "name": "Farinha, láctea, de cereais",
+  "photo": "https://images.unsplash.com/photo-1693996046865-19217d179161?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "37": {
+  "name": "Lasanha, massa fresca, cozida",
+  "photo": "https://images.unsplash.com/photo-1709429790175-b02bb1b19207?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "38": {
+  "name": "Lasanha, massa fresca, crua",
+  "photo": "https://images.unsplash.com/photo-1709429790175-b02bb1b19207?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "39": {
+  "name": "Macarrão, instantâneo",
+  "photo": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "40": {
+  "name": "Macarrão, trigo, cru",
+  "photo": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "41": {
+  "name": "Macarrão, trigo, cru, com ovos",
+  "photo": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "42": {
+  "name": "Milho, amido, cru",
+  "photo": "https://images.unsplash.com/photo-1634467524884-897d0af5e104?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "43": {
+  "name": "Milho, fubá, cru",
+  "photo": "https://images.unsplash.com/photo-1634467524884-897d0af5e104?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "44": {
+  "name": "Milho, verde, cru",
+  "photo": "https://images.unsplash.com/photo-1634467524884-897d0af5e104?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "45": {
+  "name": "Milho, verde, enlatado, drenado",
+  "photo": "https://images.unsplash.com/photo-1634467524884-897d0af5e104?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "46": {
+  "name": "Mingau tradicional, pó",
+  "photo": "https://images.unsplash.com/photo-1555078604-b2379f0e964a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "47": {
+  "name": "Pamonha, barra para cozimento, pré-cozida",
+  "photo": "https://images.unsplash.com/photo-1588848009826-602764d65627?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "48": {
+  "name": "Pão, aveia, forma",
+  "photo": "https://images.unsplash.com/photo-1626423642275-6d0df1662c96?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "49": {
+  "name": "Pão, de soja",
+  "photo": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "50": {
+  "name": "Pão, glúten, forma",
+  "photo": "https://images.unsplash.com/photo-1598373182133-52452f7691ef?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "51": {
+  "name": "Pão, milho, forma",
+  "photo": "https://images.unsplash.com/photo-1724079908191-5f7fb8d34c6f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "52": {
+  "name": "Pão, trigo, forma, integral",
+  "photo": "https://images.unsplash.com/photo-1566698629409-787a68fc5724?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "53": {
+  "name": "Pão, trigo, francês",
+  "photo": "https://images.unsplash.com/photo-1566698629409-787a68fc5724?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "54": {
+  "name": "Pão, trigo, sovado",
+  "photo": "https://images.unsplash.com/photo-1566698629409-787a68fc5724?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "55": {
+  "name": "Pastel, de carne, cru",
+  "photo": "https://images.unsplash.com/photo-1682263167429-0dbcf2c1e127?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "56": {
+  "name": "Pastel, de carne, frito",
+  "photo": "https://images.unsplash.com/photo-1682263167429-0dbcf2c1e127?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "57": {
+  "name": "Pastel, de queijo, cru",
+  "photo": "https://images.unsplash.com/photo-1728468314335-3f973a10e53d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "58": {
+  "name": "Pastel, de queijo, frito",
+  "photo": "https://images.unsplash.com/photo-1728468314335-3f973a10e53d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "59": {
+  "name": "Pastel, massa, crua",
+  "photo": "https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "60": {
+  "name": "Pastel, massa, frita",
+  "photo": "https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "61": {
+  "name": "Pipoca, com óleo de soja, sem sal",
+  "photo": "https://images.unsplash.com/photo-1578849278619-e73505e9610f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "62": {
+  "name": "Polenta, pré-cozida",
+  "photo": "https://images.unsplash.com/photo-1610964828873-46cc1210a417?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "63": {
+  "name": "Torrada, pão francês",
+  "photo": "https://images.unsplash.com/photo-1612827788868-c8632040ab64?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "64": {
+  "name": "Abóbora, cabotian, cozida",
+  "photo": "https://images.unsplash.com/photo-1592898320822-7f33da552652?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "65": {
+  "name": "Abóbora, cabotian, crua",
+  "photo": "https://images.unsplash.com/photo-1592898320822-7f33da552652?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "66": {
+  "name": "Abóbora, menina brasileira, crua",
+  "photo": "https://images.unsplash.com/photo-1528496237352-2cb43f05806d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "67": {
+  "name": "Abóbora, moranga, crua",
+  "photo": "https://images.unsplash.com/photo-1675961303936-60fe50899a37?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "68": {
+  "name": "Abóbora, moranga, refogada",
+  "photo": "https://images.unsplash.com/photo-1613931507118-955a5f42e1c4?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "69": {
+  "name": "Abóbora, pescoço, crua",
+  "photo": "https://images.unsplash.com/photo-1583260142340-1569bcfeb39c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "70": {
+  "name": "Abobrinha, italiana, cozida",
+  "photo": "https://images.unsplash.com/photo-1691480291894-75229c2bfd44?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "71": {
+  "name": "Abobrinha, italiana, crua",
+  "photo": "https://images.unsplash.com/photo-1691480291894-75229c2bfd44?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "72": {
+  "name": "Abobrinha, italiana, refogada",
+  "photo": "https://images.unsplash.com/photo-1691480291894-75229c2bfd44?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "73": {
+  "name": "Abobrinha, paulista, crua",
+  "photo": "https://images.unsplash.com/photo-1691480291894-75229c2bfd44?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "74": {
+  "name": "Acelga, crua",
+  "photo": "https://images.unsplash.com/photo-1558373235-cabfa82b2337?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "75": {
+  "name": "Agrião, cru",
+  "photo": "https://images.unsplash.com/photo-1664355048238-65d3dda1a0c2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "76": {
+  "name": "Aipo, cru",
+  "photo": "https://images.unsplash.com/photo-1582372288206-a88db541f0e8?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "77": {
+  "name": "Alface, americana, crua",
+  "photo": "https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "78": {
+  "name": "Alface, crespa, crua",
+  "photo": "https://images.unsplash.com/photo-1640958904159-51ae08bd3412?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "79": {
+  "name": "Alface, lisa, crua",
+  "photo": "https://images.unsplash.com/photo-1640958904159-51ae08bd3412?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "80": {
+  "name": "Alface, roxa, crua",
+  "photo": "https://images.unsplash.com/photo-1591193144634-a2bf060fdb36?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "81": {
+  "name": "Alfavaca, crua",
+  "photo": "https://images.unsplash.com/photo-1591495746097-8a92864d5c1f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "82": {
+  "name": "Alho, cru",
+  "photo": "https://images.unsplash.com/photo-1636210589096-a53d5dacd702?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "83": {
+  "name": "Alho-poró, cru",
+  "photo": "https://images.unsplash.com/photo-1737507844233-9bad00475be8?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "84": {
+  "name": "Almeirão, cru",
+  "photo": "https://images.unsplash.com/photo-1617884638394-d9eef1b0f40e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "85": {
+  "name": "Almeirão, refogado",
+  "photo": "https://images.unsplash.com/photo-1617884638394-d9eef1b0f40e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "86": {
+  "name": "Batata, baroa, cozida",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Arracacia_xanthorrhiza_%28boiled_and_peeled%29.JPG?width=400",
+  "source": "Wikimedia Commons — Domínio público — https://commons.wikimedia.org/wiki/File:Arracacia_xanthorrhiza_%28boiled_and_peeled%29.JPG"
+ },
+ "87": {
+  "name": "Batata, baroa, crua",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Arracacia_xanthorrhiza_supermarket.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Arracacia_xanthorrhiza_supermarket.jpg"
+ },
+ "88": {
+  "name": "Batata, doce, cozida",
+  "photo": "https://images.unsplash.com/photo-1596097635121-14b63b7a0c23?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "89": {
+  "name": "Batata, doce, crua",
+  "photo": "https://images.unsplash.com/photo-1730815048561-45df6f7f331d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "90": {
+  "name": "Batata, frita, tipo chips, industrializada",
+  "photo": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "91": {
+  "name": "Batata, inglesa, cozida",
+  "photo": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "92": {
+  "name": "Batata, inglesa, crua",
+  "photo": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "93": {
+  "name": "Batata, inglesa, frita",
+  "photo": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "94": {
+  "name": "Batata, inglesa, sauté",
+  "photo": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "95": {
+  "name": "Berinjela, cozida",
+  "photo": "https://images.unsplash.com/photo-1615484477201-9f4953340fab?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "96": {
+  "name": "Berinjela, crua",
+  "photo": "https://images.unsplash.com/photo-1615484477201-9f4953340fab?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "97": {
+  "name": "Beterraba, cozida",
+  "photo": "https://images.unsplash.com/photo-1744028982670-67ca067bedfa?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "98": {
+  "name": "Beterraba, crua",
+  "photo": "https://images.unsplash.com/photo-1744028982670-67ca067bedfa?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "99": {
+  "name": "Biscoito, polvilho doce",
+  "photo": "https://images.unsplash.com/photo-1522237825450-a0c44eecddb4?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "100": {
+  "name": "Brócolis, cozido",
+  "photo": "https://images.unsplash.com/photo-1685504445355-0e7bdf90d415?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "101": {
+  "name": "Brócolis, cru",
+  "photo": "https://images.unsplash.com/photo-1685504445355-0e7bdf90d415?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "102": {
+  "name": "Cará, cozido",
+  "photo": "https://images.unsplash.com/photo-1642004828344-3196e7f41588?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "103": {
+  "name": "Cará, cru",
+  "photo": "https://images.unsplash.com/photo-1642004828344-3196e7f41588?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "104": {
+  "name": "Caruru, cru",
+  "photo": "https://images.unsplash.com/photo-1788721834539-788bf643ec70?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "105": {
+  "name": "Catalonha, crua",
+  "photo": "https://images.unsplash.com/photo-1504545368646-957e89db7301?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "106": {
+  "name": "Catalonha, refogada",
+  "photo": "https://images.unsplash.com/photo-1504545368646-957e89db7301?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "107": {
+  "name": "Cebola, crua",
+  "photo": "https://images.unsplash.com/photo-1585849834908-3481231155e8?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "108": {
+  "name": "Cebolinha, crua",
+  "photo": "https://images.unsplash.com/photo-1602769515559-e15133a7e992?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "109": {
+  "name": "Cenoura, cozida",
+  "photo": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "110": {
+  "name": "Cenoura, crua",
+  "photo": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "111": {
+  "name": "Chicória, crua",
+  "photo": "https://images.unsplash.com/photo-1615368651029-5cd78668899b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "112": {
+  "name": "Chuchu, cozido",
+  "photo": "https://images.unsplash.com/photo-1757332914630-12ea5bb701c0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "113": {
+  "name": "Chuchu, cru",
+  "photo": "https://images.unsplash.com/photo-1757332914630-12ea5bb701c0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "114": {
+  "name": "Coentro, folhas desidratadas",
+  "photo": "https://images.unsplash.com/photo-1723810330043-dd05647294cb?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "115": {
+  "name": "Couve, manteiga, crua",
+  "photo": "https://images.unsplash.com/photo-1673643164692-f28262c71c67?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "116": {
+  "name": "Couve, manteiga, refogada",
+  "photo": "https://images.unsplash.com/photo-1673643164692-f28262c71c67?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "117": {
+  "name": "Couve-flor, crua",
+  "photo": "https://images.unsplash.com/photo-1566842600175-97dca489844f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "118": {
+  "name": "Couve-flor, cozida",
+  "photo": "https://images.unsplash.com/photo-1566842600175-97dca489844f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "119": {
+  "name": "Espinafre, Nova Zelândia, cru",
+  "photo": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "120": {
+  "name": "Espinafre, Nova Zelândia, refogado",
+  "photo": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "121": {
+  "name": "Farinha, de mandioca, crua",
+  "photo": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "122": {
+  "name": "Farinha, de mandioca, torrada",
+  "photo": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "123": {
+  "name": "Farinha, de puba",
+  "photo": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "124": {
+  "name": "Fécula, de mandioca",
+  "photo": "https://images.unsplash.com/photo-1586137712370-9b450509c587?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "125": {
+  "name": "Feijão, broto, cru",
+  "photo": "https://images.unsplash.com/photo-1645762854600-42d298660501?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "126": {
+  "name": "Inhame, cru",
+  "photo": "https://images.unsplash.com/photo-1757283961544-e161ac41b201?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "127": {
+  "name": "Jiló, cru",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/JiloDSC6811.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:JiloDSC6811.jpg"
+ },
+ "128": {
+  "name": "Jurubeba, crua",
+  "photo": "https://images.unsplash.com/photo-1670768147687-444e2d3ea4ab?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "129": {
+  "name": "Mandioca, cozida",
+  "photo": "https://images.unsplash.com/photo-1757283961570-682154747d9c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "130": {
+  "name": "Mandioca, crua",
+  "photo": "https://images.unsplash.com/photo-1757283961570-682154747d9c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "131": {
+  "name": "Mandioca, farofa, temperada",
+  "photo": "https://images.unsplash.com/photo-1757283961570-682154747d9c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "132": {
+  "name": "Mandioca, frita",
+  "photo": "https://images.unsplash.com/photo-1684893265739-a88b30c33e92?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "133": {
+  "name": "Manjericão, cru",
+  "photo": "https://images.unsplash.com/photo-1629157247277-48f870757026?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "134": {
+  "name": "Maxixe, cru",
+  "photo": "https://images.unsplash.com/photo-1788509815487-1792c92c8719?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "135": {
+  "name": "Mostarda, folha, crua",
+  "photo": "https://images.unsplash.com/photo-1644261863177-5b45b44e3790?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "136": {
+  "name": "Nhoque, batata, cozido",
+  "photo": "https://images.unsplash.com/photo-1586779245509-5f429311242f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "137": {
+  "name": "Nabo, cru",
+  "photo": "https://images.unsplash.com/photo-1648291913029-2f365923d823?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "138": {
+  "name": "Palmito, juçara, em conserva",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Heart_of_palm.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Heart_of_palm.jpg"
+ },
+ "139": {
+  "name": "Palmito, pupunha, em conserva",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Heart_of_palm.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Heart_of_palm.jpg"
+ },
+ "140": {
+  "name": "Pão, de queijo, assado",
+  "photo": "https://images.unsplash.com/photo-1559141680-d0bd7bc5af84?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "141": {
+  "name": "Pão, de queijo, cru",
+  "photo": "https://images.unsplash.com/photo-1559141680-d0bd7bc5af84?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "142": {
+  "name": "Pepino, cru",
+  "photo": "https://images.unsplash.com/photo-1449300079323-02e209d9d3a6?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "143": {
+  "name": "Pimentão, amarelo, cru",
+  "photo": "https://images.unsplash.com/photo-1730433267235-ed682d9346f9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "144": {
+  "name": "Pimentão, verde, cru",
+  "photo": "https://images.unsplash.com/photo-1585159079680-8dec029b76ed?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "145": {
+  "name": "Pimentão, vermelho, cru",
+  "photo": "https://images.unsplash.com/photo-1525607551316-4a8e16d1f9ba?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "146": {
+  "name": "Polvilho, doce",
+  "photo": "https://images.unsplash.com/photo-1586137712370-9b450509c587?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "147": {
+  "name": "Quiabo, cru",
+  "photo": "https://images.unsplash.com/photo-1558408525-1092038389ae?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "148": {
+  "name": "Rabanete, cru",
+  "photo": "https://images.unsplash.com/photo-1585369496178-144fd937f249?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "149": {
+  "name": "Repolho, branco, cru",
+  "photo": "https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "150": {
+  "name": "Repolho, roxo, cru",
+  "photo": "https://images.unsplash.com/photo-1651172915092-4389b362b25d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "151": {
+  "name": "Repolho, roxo, refogado",
+  "photo": "https://images.unsplash.com/photo-1651172915092-4389b362b25d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "152": {
+  "name": "Rúcula, crua",
+  "photo": "https://images.unsplash.com/photo-1514910103003-aa6b5e4239ad?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "153": {
+  "name": "Salsa, crua",
+  "photo": "https://images.unsplash.com/photo-1633640737481-2e9aabd87033?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "154": {
+  "name": "Seleta de legumes, enlatada",
+  "photo": "https://images.unsplash.com/photo-1597362925123-77861d3fbac7?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "155": {
+  "name": "Serralha, crua",
+  "photo": "https://images.unsplash.com/photo-1624300477446-d379e923eca8?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "156": {
+  "name": "Taioba, crua",
+  "photo": "https://images.unsplash.com/photo-1587334274328-64186a80aeee?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "157": {
+  "name": "Tomate, com semente, cru",
+  "photo": "https://images.unsplash.com/photo-1582284540020-8acbe03f4924?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "158": {
+  "name": "Tomate, extrato",
+  "photo": "https://images.unsplash.com/photo-1610099167931-33655a52194b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "159": {
+  "name": "Tomate, molho industrializado",
+  "photo": "https://images.unsplash.com/photo-1594057687713-5fd14eed1c17?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "160": {
+  "name": "Tomate, purê",
+  "photo": "https://images.unsplash.com/photo-1615486171815-2611a6e3cd02?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "161": {
+  "name": "Tomate, salada",
+  "photo": "https://images.unsplash.com/photo-1623855244697-5d8fbe9c7892?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "162": {
+  "name": "Vagem, crua",
+  "photo": "https://images.unsplash.com/photo-1574963835594-61eede2070dc?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "163": {
+  "name": "Abacate, cru",
+  "photo": "https://images.unsplash.com/photo-1519162808019-7de1683fa2ad?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "164": {
+  "name": "Abacaxi, cru",
+  "photo": "https://images.unsplash.com/photo-1589820296156-2454bb8a6ad1?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "165": {
+  "name": "Abacaxi, polpa, congelada",
+  "photo": "https://images.unsplash.com/photo-1589820296156-2454bb8a6ad1?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "166": {
+  "name": "Abiu, cru",
+  "photo": "https://images.unsplash.com/photo-1624436518795-a2c1c77d6896?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "167": {
+  "name": "Açaí, polpa, com xarope de guaraná e glucose",
+  "photo": "https://images.unsplash.com/photo-1654923064926-be7e64267a31?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "168": {
+  "name": "Açaí, polpa, congelada",
+  "photo": "https://images.unsplash.com/photo-1654923064926-be7e64267a31?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "169": {
+  "name": "Acerola, crua",
+  "photo": "https://images.unsplash.com/photo-1528821154947-1aa3d1b74941?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "170": {
+  "name": "Acerola, polpa, congelada",
+  "photo": "https://images.unsplash.com/photo-1528821154947-1aa3d1b74941?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "171": {
+  "name": "Ameixa, calda, enlatada",
+  "photo": "https://images.unsplash.com/photo-1564750497011-ead0ce4b9448?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "172": {
+  "name": "Ameixa, crua",
+  "photo": "https://images.unsplash.com/photo-1564750497011-ead0ce4b9448?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "173": {
+  "name": "Ameixa, em calda, enlatada, drenada",
+  "photo": "https://images.unsplash.com/photo-1564750497011-ead0ce4b9448?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "174": {
+  "name": "Atemóia, crua",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Atemola_%28cross_of_Annona_cherimola_and_Annona_squamosa%29.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Atemola_%28cross_of_Annona_cherimola_and_Annona_squamosa%29.jpg"
+ },
+ "175": {
+  "name": "Banana, da terra, crua",
+  "photo": "https://images.unsplash.com/photo-1617631716600-6a454b430367?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "176": {
+  "name": "Banana, doce em barra",
+  "photo": "https://images.unsplash.com/photo-1657047869582-591602f79a7a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "177": {
+  "name": "Banana, figo, crua",
+  "photo": "https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "178": {
+  "name": "Banana, maçã, crua",
+  "photo": "https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "179": {
+  "name": "Banana, nanica, crua",
+  "photo": "https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "180": {
+  "name": "Banana, ouro, crua",
+  "photo": "https://images.unsplash.com/photo-1603833665858-e61d17a86224?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "181": {
+  "name": "Banana, pacova, crua",
+  "photo": "https://images.unsplash.com/photo-1617631716600-6a454b430367?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "182": {
+  "name": "Banana, prata, crua",
+  "photo": "https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "183": {
+  "name": "Cacau, cru",
+  "photo": "https://images.unsplash.com/photo-1493925410384-84f842e616fb?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "184": {
+  "name": "Cajá-Manga, cru",
+  "photo": "https://images.unsplash.com/photo-1688096942177-f91e381f878a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "185": {
+  "name": "Cajá, polpa, congelada",
+  "photo": "https://images.unsplash.com/photo-1762509125242-c3de709ba738?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "186": {
+  "name": "Caju, cru",
+  "photo": "https://images.unsplash.com/photo-1754449503068-43215deac414?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "187": {
+  "name": "Caju, polpa, congelada",
+  "photo": "https://images.unsplash.com/photo-1754449503068-43215deac414?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "188": {
+  "name": "Caju, suco concentrado, envasado",
+  "photo": "https://images.unsplash.com/photo-1754449503068-43215deac414?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "189": {
+  "name": "Caqui, chocolate, cru",
+  "photo": "https://images.unsplash.com/photo-1697434467948-50f3d674dee1?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "190": {
+  "name": "Carambola, crua",
+  "photo": "https://images.unsplash.com/photo-1605879883262-0cd26b362f54?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "191": {
+  "name": "Ciriguela, crua",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciriguela_%28Spondias_purpurea%29_fruto_cortado_e_inteiro.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ciriguela_%28Spondias_purpurea%29_fruto_cortado_e_inteiro.jpg"
+ },
+ "192": {
+  "name": "Cupuaçu, cru",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Theobroma_grandiflorum%2C_source_of_Cupulate_Chocolate_%289906147393%29.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Theobroma_grandiflorum%2C_source_of_Cupulate_Chocolate_%289906147393%29.jpg"
+ },
+ "193": {
+  "name": "Cupuaçu, polpa, congelada",
+  "photo": "https://images.unsplash.com/photo-1589990399444-725397d2571a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "194": {
+  "name": "Figo, cru",
+  "photo": "https://images.unsplash.com/photo-1635341814161-d696d538542c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "195": {
+  "name": "Figo, enlatado, em calda",
+  "photo": "https://images.unsplash.com/photo-1635341814161-d696d538542c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "196": {
+  "name": "Fruta-pão, crua",
+  "photo": "https://images.unsplash.com/photo-1651505167140-779a37f26b52?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "197": {
+  "name": "Goiaba, branca, com casca, crua",
+  "photo": "https://images.unsplash.com/photo-1693399991519-bef70bed19a2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "198": {
+  "name": "Goiaba, doce em pasta",
+  "photo": "https://images.unsplash.com/photo-1693399991519-bef70bed19a2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "199": {
+  "name": "Goiaba, doce, cascão",
+  "photo": "https://images.unsplash.com/photo-1693399991519-bef70bed19a2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "200": {
+  "name": "Goiaba, vermelha, com casca, crua",
+  "photo": "https://images.unsplash.com/photo-1693399991519-bef70bed19a2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "201": {
+  "name": "Graviola, crua",
+  "photo": "https://images.unsplash.com/photo-1582248787745-e2ee014c16d9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "202": {
+  "name": "Graviola, polpa, congelada",
+  "photo": "https://images.unsplash.com/photo-1582248787745-e2ee014c16d9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "203": {
+  "name": "Jabuticaba, crua",
+  "photo": "https://images.unsplash.com/photo-1671554327861-6b81f6ef7461?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "204": {
+  "name": "Jaca, crua",
+  "photo": "https://images.unsplash.com/photo-1624711078028-19ed36a91f02?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "205": {
+  "name": "Jambo, cru",
+  "photo": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "206": {
+  "name": "Jamelão, cru",
+  "photo": "https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "207": {
+  "name": "Kiwi, cru",
+  "photo": "https://images.unsplash.com/photo-1679065103638-7360cb935fac?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "208": {
+  "name": "Laranja, baía, crua",
+  "photo": "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "209": {
+  "name": "Laranja, baía, suco",
+  "photo": "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "210": {
+  "name": "Laranja, da terra, crua",
+  "photo": "https://images.unsplash.com/photo-1509391618207-32f1fa13c1d2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "211": {
+  "name": "Laranja, da terra, suco",
+  "photo": "https://images.unsplash.com/photo-1509391618207-32f1fa13c1d2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "212": {
+  "name": "Laranja, lima, crua",
+  "photo": "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "213": {
+  "name": "Laranja, lima, suco",
+  "photo": "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "214": {
+  "name": "Laranja, pêra, crua",
+  "photo": "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "215": {
+  "name": "Laranja, pêra, suco",
+  "photo": "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "216": {
+  "name": "Laranja, valência, crua",
+  "photo": "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "217": {
+  "name": "Laranja, valência, suco",
+  "photo": "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "218": {
+  "name": "Limão, cravo, suco",
+  "photo": "https://images.unsplash.com/photo-1582287104445-6754664dbdb2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "219": {
+  "name": "Limão, galego, suco",
+  "photo": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "220": {
+  "name": "Limão, tahiti, cru",
+  "photo": "https://images.unsplash.com/photo-1578855691621-8a08ea00d1fb?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "221": {
+  "name": "Maçã, Argentina, com casca, crua",
+  "photo": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "222": {
+  "name": "Maçã, Fuji, com casca, crua",
+  "photo": "https://images.unsplash.com/photo-1630563451961-ac2ff27616ab?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "223": {
+  "name": "Macaúba, crua",
+  "photo": "https://images.unsplash.com/photo-1602918222794-91046e45cfe7?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "224": {
+  "name": "Mamão, doce em calda, drenado",
+  "photo": "https://images.unsplash.com/photo-1526318472351-c75fcf070305?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "225": {
+  "name": "Mamão, Formosa, cru",
+  "photo": "https://images.unsplash.com/photo-1526318472351-c75fcf070305?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "226": {
+  "name": "Mamão, Papaia, cru",
+  "photo": "https://images.unsplash.com/photo-1526318472351-c75fcf070305?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "227": {
+  "name": "Mamão verde, doce em calda, drenado",
+  "photo": "https://images.unsplash.com/photo-1771724324817-e83bf81bf702?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "228": {
+  "name": "Manga, Haden, crua",
+  "photo": "https://images.unsplash.com/photo-1732472581875-89ff83f18439?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "229": {
+  "name": "Manga, Palmer, crua",
+  "photo": "https://images.unsplash.com/photo-1732472581875-89ff83f18439?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "230": {
+  "name": "Manga, polpa, congelada",
+  "photo": "https://images.unsplash.com/photo-1635716279493-d1e30afc25a0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "231": {
+  "name": "Manga, Tommy Atkins, crua",
+  "photo": "https://images.unsplash.com/photo-1732472581875-89ff83f18439?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "232": {
+  "name": "Maracujá, cru",
+  "photo": "https://images.unsplash.com/photo-1604495772376-9657f0035eb5?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "233": {
+  "name": "Maracujá, polpa, congelada",
+  "photo": "https://images.unsplash.com/photo-1604495772376-9657f0035eb5?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "234": {
+  "name": "Maracujá, suco concentrado, envasado",
+  "photo": "https://images.unsplash.com/photo-1604495772376-9657f0035eb5?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "235": {
+  "name": "Melancia, crua",
+  "photo": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "236": {
+  "name": "Melão, cru",
+  "photo": "https://images.unsplash.com/photo-1571575173700-afb9492e6a50?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "237": {
+  "name": "Mexerica, Murcote, crua",
+  "photo": "https://images.unsplash.com/photo-1605723937099-84ce35162741?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "238": {
+  "name": "Mexerica, Rio, crua",
+  "photo": "https://images.unsplash.com/photo-1605723937099-84ce35162741?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "239": {
+  "name": "Morango, cru",
+  "photo": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "240": {
+  "name": "Nêspera, crua",
+  "photo": "https://images.unsplash.com/photo-1759166690368-cdc9cd39d4a3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "241": {
+  "name": "Pequi, cru",
+  "photo": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "242": {
+  "name": "Pêra, Park, crua",
+  "photo": "https://images.unsplash.com/photo-1615484477778-ca3b77940c25?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "243": {
+  "name": "Pêra, Williams, crua",
+  "photo": "https://images.unsplash.com/photo-1615484477778-ca3b77940c25?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "244": {
+  "name": "Pêssego, Aurora, cru",
+  "photo": "https://images.unsplash.com/photo-1639588473831-dd9d014646ae?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "245": {
+  "name": "Pêssego, enlatado, em calda",
+  "photo": "https://images.unsplash.com/photo-1639588473831-dd9d014646ae?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "246": {
+  "name": "Pinha, crua",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sugar_apple_with_cross_section.jpg?width=400",
+  "source": "Wikimedia Commons — GFDL 1.2 — https://commons.wikimedia.org/wiki/File:Sugar_apple_with_cross_section.jpg"
+ },
+ "247": {
+  "name": "Pitanga, crua",
+  "photo": "https://images.unsplash.com/photo-1744003169142-14dcdbe0d80b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "248": {
+  "name": "Pitanga, polpa, congelada",
+  "photo": "https://images.unsplash.com/photo-1744003169142-14dcdbe0d80b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "249": {
+  "name": "Romã, crua",
+  "photo": "https://images.unsplash.com/photo-1574709755254-fcd942d09d5a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "250": {
+  "name": "Tamarindo, cru",
+  "photo": "https://images.unsplash.com/photo-1677938578361-3398b297ea7f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "251": {
+  "name": "Tangerina, Poncã, crua",
+  "photo": "https://images.unsplash.com/photo-1605723937099-84ce35162741?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "252": {
+  "name": "Tangerina, Poncã, suco",
+  "photo": "https://images.unsplash.com/photo-1605723937099-84ce35162741?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "253": {
+  "name": "Tucumã, cru",
+  "photo": "https://images.unsplash.com/photo-1602918222794-91046e45cfe7?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "254": {
+  "name": "Umbu, cru",
+  "photo": "https://images.unsplash.com/photo-1684154741246-75da6364103b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "255": {
+  "name": "Umbu, polpa, congelada",
+  "photo": "https://images.unsplash.com/photo-1684154741246-75da6364103b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "256": {
+  "name": "Uva, Itália, crua",
+  "photo": "https://images.unsplash.com/photo-1637715924886-cbe4485f90b9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "257": {
+  "name": "Uva, Rubi, crua",
+  "photo": "https://images.unsplash.com/photo-1602170284188-6a820463dc2b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "258": {
+  "name": "Uva, suco concentrado, envasado",
+  "photo": "https://images.unsplash.com/photo-1634033200138-9aafe85c18ab?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "259": {
+  "name": "Azeite, de dendê",
+  "photo": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "260": {
+  "name": "Azeite, de oliva, extra virgem",
+  "photo": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "261": {
+  "name": "Manteiga, com sal",
+  "photo": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "262": {
+  "name": "Manteiga, sem sal",
+  "photo": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "263": {
+  "name": "Margarina, com óleo hidrogenado, com sal (65% de lipídeos)",
+  "photo": "https://images.unsplash.com/photo-1587185717368-4d92f8de4ad2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "264": {
+  "name": "Margarina, com óleo hidrogenado, sem sal (80% de lipídeos)",
+  "photo": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "265": {
+  "name": "Margarina, com óleo interesterificado, com sal (65%de lipídeos)",
+  "photo": "https://images.unsplash.com/photo-1662988564746-4fc159c87f2d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "266": {
+  "name": "Margarina, com óleo interesterificado, sem sal (65% de lipídeos)",
+  "photo": "https://images.unsplash.com/photo-1662988564960-e7937ade2c99?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "267": {
+  "name": "Óleo, de babaçu",
+  "photo": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "268": {
+  "name": "Óleo, de canola",
+  "photo": "https://images.unsplash.com/photo-1588144214291-01f2808940fc?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "269": {
+  "name": "Óleo, de girassol",
+  "photo": "https://images.unsplash.com/photo-1539082929143-fddeb132545e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "270": {
+  "name": "Óleo, de milho",
+  "photo": "https://images.unsplash.com/photo-1784677149671-f39bfd53b566?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "271": {
+  "name": "Óleo, de pequi",
+  "photo": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "272": {
+  "name": "Óleo, de soja",
+  "photo": "https://images.unsplash.com/photo-1652282556241-0ce13285d00f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "273": {
+  "name": "Abadejo, filé, congelado, assado",
+  "photo": "https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "274": {
+  "name": "Abadejo, filé, congelado,cozido",
+  "photo": "https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "275": {
+  "name": "Abadejo, filé, congelado, cru",
+  "photo": "https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "276": {
+  "name": "Abadejo, filé, congelado, grelhado",
+  "photo": "https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "277": {
+  "name": "Atum, conserva em óleo",
+  "photo": "https://images.unsplash.com/photo-1593969430155-d2b315c03c6d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "278": {
+  "name": "Atum, fresco, cru",
+  "photo": "https://images.unsplash.com/photo-1583953595980-e58272121563?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "279": {
+  "name": "Bacalhau, salgado, cru",
+  "photo": "https://images.unsplash.com/photo-1582456060876-d3a0fc47cdee?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "280": {
+  "name": "Bacalhau, salgado, refogado",
+  "photo": "https://images.unsplash.com/photo-1582456060876-d3a0fc47cdee?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "281": {
+  "name": "Cação, posta, com farinha de trigo, frita",
+  "photo": "https://images.unsplash.com/photo-1601314002592-b8734bca6604?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "282": {
+  "name": "Cação, posta, cozida",
+  "photo": "https://images.unsplash.com/photo-1601314002592-b8734bca6604?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "283": {
+  "name": "Cação, posta, crua",
+  "photo": "https://images.unsplash.com/photo-1601314002592-b8734bca6604?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "284": {
+  "name": "Camarão, Rio Grande, grande, cozido",
+  "photo": "https://images.unsplash.com/photo-1628919350249-eb45d8829629?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "285": {
+  "name": "Camarão, Rio Grande, grande, cru",
+  "photo": "https://images.unsplash.com/photo-1628919350249-eb45d8829629?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "286": {
+  "name": "Camarão, Sete Barbas, sem cabeça, com casca, frito",
+  "photo": "https://images.unsplash.com/photo-1628919350249-eb45d8829629?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "287": {
+  "name": "Caranguejo, cozido",
+  "photo": "https://images.unsplash.com/photo-1553659971-f01207815844?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "288": {
+  "name": "Corimba, cru",
+  "photo": "https://images.unsplash.com/photo-1541441056316-443fff347c40?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "289": {
+  "name": "Corimbatá, assado",
+  "photo": "https://i.ytimg.com/vi/GIIY6JQ-r3E/hq720.jpg",
+  "source": "YouTube (miniatura do vídeo \"Curimatã ovada cozida no leite\") — uso com crédito"
+ },
+ "290": {
+  "name": "Corimbatá, cozido",
+  "photo": "https://i.ytimg.com/vi/GIIY6JQ-r3E/hq720.jpg",
+  "source": "YouTube (miniatura do vídeo \"Curimatã ovada cozida no leite\") — uso com crédito"
+ },
+ "291": {
+  "name": "Corvina de água doce, crua",
+  "photo": "https://images.unsplash.com/photo-1697748836791-9ddf7e616ece?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "292": {
+  "name": "Corvina do mar, crua",
+  "photo": "https://images.unsplash.com/photo-1697748836791-9ddf7e616ece?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "293": {
+  "name": "Corvina grande, assada",
+  "photo": "https://images.unsplash.com/photo-1697748836791-9ddf7e616ece?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "294": {
+  "name": "Corvina grande, cozida",
+  "photo": "https://images.unsplash.com/photo-1697748836791-9ddf7e616ece?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "295": {
+  "name": "Dourada de água doce, fresca",
+  "photo": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "296": {
+  "name": "Lambari, congelado, cru",
+  "photo": "https://images.unsplash.com/photo-1790009601970-7ff7a0a573ec?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "297": {
+  "name": "Lambari, congelado, frito",
+  "photo": "https://images.unsplash.com/photo-1790009601970-7ff7a0a573ec?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "298": {
+  "name": "Lambari, fresco, cru",
+  "photo": "https://images.unsplash.com/photo-1790009601970-7ff7a0a573ec?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "299": {
+  "name": "Manjuba, com farinha de trigo, frita",
+  "photo": "https://images.unsplash.com/photo-1780823231663-6f08dde9b54c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "300": {
+  "name": "Manjuba, frita",
+  "photo": "https://images.unsplash.com/photo-1780823231663-6f08dde9b54c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "301": {
+  "name": "Merluza, filé, assado",
+  "photo": "https://images.unsplash.com/photo-1633244092661-4519a1ffc67e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "302": {
+  "name": "Merluza, filé, cru",
+  "photo": "https://images.unsplash.com/photo-1633244092661-4519a1ffc67e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "303": {
+  "name": "Merluza, filé, frito",
+  "photo": "https://images.unsplash.com/photo-1633244092661-4519a1ffc67e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "304": {
+  "name": "Pescada, branca, crua",
+  "photo": "https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "305": {
+  "name": "Pescada, branca, frita",
+  "photo": "https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "306": {
+  "name": "Pescada, filé, com farinha de trigo, frito",
+  "photo": "https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "307": {
+  "name": "Pescada, filé, cru",
+  "photo": "https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "308": {
+  "name": "Pescada, filé, frito",
+  "photo": "https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "309": {
+  "name": "Pescada, filé, molho escabeche",
+  "photo": "https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "310": {
+  "name": "Pescadinha, crua",
+  "photo": "https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "311": {
+  "name": "Pintado, assado",
+  "photo": "https://images.unsplash.com/photo-1579208030886-b937da0925dc?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "312": {
+  "name": "Pintado, cru",
+  "photo": "https://images.unsplash.com/photo-1579208030886-b937da0925dc?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "313": {
+  "name": "Pintado, grelhado",
+  "photo": "https://images.unsplash.com/photo-1579208030886-b937da0925dc?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "314": {
+  "name": "Porquinho, cru",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Pez_ballesta_%28Balistes_capriscus%29%2C_isla_de_Mouro%2C_Santander%2C_Espa%C3%B1a%2C_2019-08-15%2C_DD_85.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pez_ballesta_%28Balistes_capriscus%29%2C_isla_de_Mouro%2C_Santander%2C_Espa%C3%B1a%2C_2019-08-15%2C_DD_85.jpg"
+ },
+ "315": {
+  "name": "Salmão, filé, com pele, fresco, grelhado",
+  "photo": "https://images.unsplash.com/photo-1499125562588-29fb8a56b5d5?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "316": {
+  "name": "Salmão, sem pele, fresco, cru",
+  "photo": "https://images.unsplash.com/photo-1499125562588-29fb8a56b5d5?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "317": {
+  "name": "Salmão, sem pele, fresco, grelhado",
+  "photo": "https://images.unsplash.com/photo-1499125562588-29fb8a56b5d5?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "318": {
+  "name": "Sardinha, assada",
+  "photo": "https://images.unsplash.com/photo-1600699899970-b1c9fadd8f9e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "319": {
+  "name": "Sardinha, conserva em óleo",
+  "photo": "https://images.unsplash.com/photo-1585769448445-efca2df879e6?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "320": {
+  "name": "Sardinha, frita",
+  "photo": "https://images.unsplash.com/photo-1583144387451-8e17f0411183?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "321": {
+  "name": "Sardinha, inteira, crua",
+  "photo": "https://images.unsplash.com/photo-1567087978459-8a8eeac7bc75?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "322": {
+  "name": "Tucunaré, filé, congelado, cru",
+  "photo": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "323": {
+  "name": "Apresuntado",
+  "photo": "https://images.unsplash.com/photo-1609518317991-10acee259279?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "324": {
+  "name": "Caldo de carne, tablete",
+  "photo": "https://static.itdg.com.br/images/auto-auto/24c4752ca5b48f1d43d90c28fa93e81d/como-fazer-caldo-knorr-caseiro.jpg",
+  "source": "TudoGostoso — https://www.tudogostoso.com.br/noticias/como-fazer-caldo-knorr-caseiro-de-frango-de-carne-vegetariano-e-mais-a6799.htm (uso com crédito ao site)"
+ },
+ "325": {
+  "name": "Caldo de galinha, tablete",
+  "photo": "https://static.itdg.com.br/images/auto-auto/24c4752ca5b48f1d43d90c28fa93e81d/como-fazer-caldo-knorr-caseiro.jpg",
+  "source": "TudoGostoso — https://www.tudogostoso.com.br/noticias/como-fazer-caldo-knorr-caseiro-de-frango-de-carne-vegetariano-e-mais-a6799.htm (uso com crédito ao site)"
+ },
+ "326": {
+  "name": "Carne, bovina, acém, moído, cozido",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "327": {
+  "name": "Carne, bovina, acém, moído, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "328": {
+  "name": "Carne, bovina, acém, sem gordura, cozido",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "329": {
+  "name": "Carne, bovina, acém, sem gordura, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "330": {
+  "name": "Carne, bovina, almôndegas, cruas",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "331": {
+  "name": "Carne, bovina, almôndegas, fritas",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "332": {
+  "name": "Carne, bovina, bucho, cozido",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "333": {
+  "name": "Carne, bovina, bucho, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "334": {
+  "name": "Carne, bovina, capa de contra-filé, com gordura, crua",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "335": {
+  "name": "Carne, bovina, capa de contra-filé, com gordura, grelhada",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "336": {
+  "name": "Carne, bovina, capa de contra-filé, sem gordura, crua",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "337": {
+  "name": "Carne, bovina, capa de contra-filé, sem gordura, grelhada",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "338": {
+  "name": "Carne, bovina, charque, cozido",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "339": {
+  "name": "Carne, bovina, charque, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "340": {
+  "name": "Carne, bovina, contra-filé, à milanesa",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "341": {
+  "name": "Carne, bovina, contra-filé de costela, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "342": {
+  "name": "Carne, bovina, contra-filé de costela, grelhado",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "343": {
+  "name": "Carne, bovina, contra-filé, com gordura, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "344": {
+  "name": "Carne, bovina, contra-filé, com gordura, grelhado",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "345": {
+  "name": "Carne, bovina, contra-filé, sem gordura, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "346": {
+  "name": "Carne, bovina, contra-filé, sem gordura, grelhado",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "347": {
+  "name": "Carne, bovina, costela, assada",
+  "photo": "https://images.unsplash.com/photo-1595507238835-bff863eb6edb?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "348": {
+  "name": "Carne, bovina, costela, crua",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "349": {
+  "name": "Carne, bovina, coxão duro, sem gordura, cozido",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "350": {
+  "name": "Carne, bovina, coxão duro, sem gordura, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "351": {
+  "name": "Carne, bovina, coxão mole, sem gordura, cozido",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "352": {
+  "name": "Carne, bovina, coxão mole, sem gordura, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "353": {
+  "name": "Carne, bovina, cupim, assado",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "354": {
+  "name": "Carne, bovina, cupim, cru",
+  "photo": "https://images.unsplash.com/photo-1571067224158-622a54542fed?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "355": {
+  "name": "Carne, bovina, fígado, cru",
+  "photo": "https://images.unsplash.com/photo-1624749731632-55baff07f18c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "356": {
+  "name": "Carne, bovina, fígado, grelhado",
+  "photo": "https://images.unsplash.com/photo-1678684277852-f63a7e359435?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "357": {
+  "name": "Carne, bovina, filé mingnon, sem gordura, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "358": {
+  "name": "Carne, bovina, filé mingnon, sem gordura, grelhado",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "359": {
+  "name": "Carne, bovina, flanco, sem gordura, cozido",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "360": {
+  "name": "Carne, bovina, flanco, sem gordura, cru",
+  "photo": "https://images.unsplash.com/photo-1652690772694-ac68867c30f1?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "361": {
+  "name": "Carne, bovina, fraldinha, com gordura, cozida",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "362": {
+  "name": "Carne, bovina, fraldinha, com gordura, crua",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "363": {
+  "name": "Carne, bovina, lagarto, cozido",
+  "photo": "https://images.unsplash.com/photo-1628497622880-896ed64d6034?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "364": {
+  "name": "Carne, bovina, lagarto, cru",
+  "photo": "https://images.unsplash.com/photo-1723893905879-0e309c2a8e06?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "365": {
+  "name": "Carne, bovina, língua, cozida",
+  "photo": "https://images.unsplash.com/photo-1785735364389-43f26185f2cd?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "366": {
+  "name": "Carne, bovina, língua, crua",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ox_tongue_with_salad_and_fries_from_Gathering.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ox_tongue_with_salad_and_fries_from_Gathering.jpg"
+ },
+ "367": {
+  "name": "Carne, bovina, maminha, crua",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "368": {
+  "name": "Carne, bovina, maminha, grelhada",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "369": {
+  "name": "Carne, bovina, miolo de alcatra, sem gordura, cru",
+  "photo": "https://images.unsplash.com/photo-1613454320437-0c228c8b1723?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "370": {
+  "name": "Carne, bovina, miolo de alcatra, sem gordura, grelhado",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "371": {
+  "name": "Carne, bovina, músculo, sem gordura, cozido",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "372": {
+  "name": "Carne, bovina, músculo, sem gordura, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "373": {
+  "name": "Carne, bovina, paleta, com gordura, crua",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "374": {
+  "name": "Carne, bovina, paleta, sem gordura, cozida",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "375": {
+  "name": "Carne, bovina, paleta, sem gordura, crua",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "376": {
+  "name": "Carne, bovina, patinho, sem gordura, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "377": {
+  "name": "Carne, bovina, patinho, sem gordura, grelhado",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "378": {
+  "name": "Carne, bovina, peito, sem gordura, cozido",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "379": {
+  "name": "Carne, bovina, peito, sem gordura, cru",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "380": {
+  "name": "Carne, bovina, picanha, com gordura, crua",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "381": {
+  "name": "Carne, bovina, picanha, com gordura, grelhada",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "382": {
+  "name": "Carne, bovina, picanha, sem gordura, crua",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "383": {
+  "name": "Carne, bovina, picanha, sem gordura, grelhada",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "384": {
+  "name": "Carne, bovina, seca, cozida",
+  "photo": "https://images.unsplash.com/photo-1567529855370-57ecd066454c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "385": {
+  "name": "Carne, bovina, seca, crua",
+  "photo": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "386": {
+  "name": "Coxinha de frango, frita",
+  "photo": "https://images.unsplash.com/photo-1641848462639-88ff847243dc?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "387": {
+  "name": "Croquete, de carne, cru",
+  "photo": "https://images.unsplash.com/photo-1665913440061-12a80316bc22?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "388": {
+  "name": "Croquete, de carne, frito",
+  "photo": "https://images.unsplash.com/photo-1767974963436-2208b3553561?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "389": {
+  "name": "Empada de frango, pré-cozida, assada",
+  "photo": "https://images.unsplash.com/photo-1628642585518-2d63c2beab6b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "390": {
+  "name": "Empada, de frango, pré-cozida",
+  "photo": "https://images.unsplash.com/photo-1619051965508-0872c572ee34?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "391": {
+  "name": "Frango, asa, com pele, crua",
+  "photo": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "392": {
+  "name": "Frango, caipira, inteiro, com pele, cozido",
+  "photo": "https://images.unsplash.com/photo-1606728035253-49e8a23146de?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "393": {
+  "name": "Frango, caipira, inteiro, sem pele, cozido",
+  "photo": "https://images.unsplash.com/photo-1606728035253-49e8a23146de?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "394": {
+  "name": "Frango, coração, cru",
+  "photo": "https://images.unsplash.com/photo-1682991136736-a2b44623eeba?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "395": {
+  "name": "Frango, coração, grelhado",
+  "photo": "https://images.unsplash.com/photo-1682991136736-a2b44623eeba?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "396": {
+  "name": "Frango, coxa, com pele, assada",
+  "photo": "https://images.unsplash.com/photo-1638439430466-b2bb7fdc1d67?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "397": {
+  "name": "Frango, coxa, com pele, crua",
+  "photo": "https://images.unsplash.com/photo-1638439430466-b2bb7fdc1d67?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "398": {
+  "name": "Frango, coxa, sem pele, cozida",
+  "photo": "https://images.unsplash.com/photo-1638439430466-b2bb7fdc1d67?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "399": {
+  "name": "Frango, coxa, sem pele, crua",
+  "photo": "https://images.unsplash.com/photo-1638439430466-b2bb7fdc1d67?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "400": {
+  "name": "Frango, fígado, cru",
+  "photo": "https://images.unsplash.com/photo-1600180786608-28d06391d25c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "401": {
+  "name": "Frango, filé, à milanesa",
+  "photo": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "402": {
+  "name": "Frango, inteiro, com pele, cru",
+  "photo": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "403": {
+  "name": "Frango, inteiro, sem pele, assado",
+  "photo": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "404": {
+  "name": "Frango, inteiro, sem pele, cozido",
+  "photo": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "405": {
+  "name": "Frango, inteiro, sem pele, cru",
+  "photo": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "406": {
+  "name": "Frango, peito, com pele, assado",
+  "photo": "https://images.unsplash.com/photo-1670398564097-0762e1b30b3a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "407": {
+  "name": "Frango, peito, com pele, cru",
+  "photo": "https://images.unsplash.com/photo-1670398564097-0762e1b30b3a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "408": {
+  "name": "Frango, peito, sem pele, cozido",
+  "photo": "https://images.unsplash.com/photo-1670398564097-0762e1b30b3a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "409": {
+  "name": "Frango, peito, sem pele, cru",
+  "photo": "https://images.unsplash.com/photo-1670398564097-0762e1b30b3a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "410": {
+  "name": "Frango, peito, sem pele, grelhado",
+  "photo": "https://images.unsplash.com/photo-1670398564097-0762e1b30b3a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "411": {
+  "name": "Frango, sobrecoxa, com pele, assada",
+  "photo": "https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "412": {
+  "name": "Frango, sobrecoxa, com pele, crua",
+  "photo": "https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "413": {
+  "name": "Frango, sobrecoxa, sem pele, assada",
+  "photo": "https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "414": {
+  "name": "Frango, sobrecoxa, sem pele, crua",
+  "photo": "https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "415": {
+  "name": "Hambúrguer, bovino, cru",
+  "photo": "https://images.unsplash.com/photo-1669490882811-703aa7f0d7a0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "416": {
+  "name": "Hambúrguer, bovino, frito",
+  "photo": "https://images.unsplash.com/photo-1669490882811-703aa7f0d7a0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "417": {
+  "name": "Hambúrguer, bovino, grelhado",
+  "photo": "https://images.unsplash.com/photo-1669490882811-703aa7f0d7a0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "418": {
+  "name": "Lingüiça, frango, crua",
+  "photo": "https://images.unsplash.com/photo-1585325701165-351af916e581?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "419": {
+  "name": "Lingüiça, frango, frita",
+  "photo": "https://images.unsplash.com/photo-1585325701165-351af916e581?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "420": {
+  "name": "Lingüiça, frango, grelhada",
+  "photo": "https://images.unsplash.com/photo-1585325701165-351af916e581?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "421": {
+  "name": "Lingüiça, porco, crua",
+  "photo": "https://images.unsplash.com/photo-1585325701165-351af916e581?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "422": {
+  "name": "Lingüiça, porco, frita",
+  "photo": "https://images.unsplash.com/photo-1585325701165-351af916e581?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "423": {
+  "name": "Lingüiça, porco, grelhada",
+  "photo": "https://images.unsplash.com/photo-1585325701165-351af916e581?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "424": {
+  "name": "Mortadela",
+  "photo": "https://images.unsplash.com/photo-1630940466901-f89d2b6cd8bf?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "425": {
+  "name": "Peru, congelado, assado",
+  "photo": "https://images.unsplash.com/photo-1574672280600-4accfa5b6f98?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "426": {
+  "name": "Peru, congelado, cru",
+  "photo": "https://images.unsplash.com/photo-1574672280600-4accfa5b6f98?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "427": {
+  "name": "Porco, bisteca, crua",
+  "photo": "https://images.unsplash.com/photo-1611059263765-f57653f3bba3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "428": {
+  "name": "Porco, bisteca, frita",
+  "photo": "https://images.unsplash.com/photo-1611059263765-f57653f3bba3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "429": {
+  "name": "Porco, bisteca, grelhada",
+  "photo": "https://images.unsplash.com/photo-1611059263765-f57653f3bba3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "430": {
+  "name": "Porco, costela, assada",
+  "photo": "https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "431": {
+  "name": "Porco, costela, crua",
+  "photo": "https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "432": {
+  "name": "Porco, lombo, assado",
+  "photo": "https://images.unsplash.com/photo-1628268909376-e8c44bb3153f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "433": {
+  "name": "Porco, lombo, cru",
+  "photo": "https://images.unsplash.com/photo-1628268909376-e8c44bb3153f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "434": {
+  "name": "Porco, orelha, salgada, crua",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Pig%27s_ear_Lithuanian.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pig%27s_ear_Lithuanian.jpg"
+ },
+ "435": {
+  "name": "Porco, pernil, assado",
+  "photo": "https://images.unsplash.com/photo-1523986490752-c28064f26be3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "436": {
+  "name": "Porco, pernil, cru",
+  "photo": "https://images.unsplash.com/photo-1523986490752-c28064f26be3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "437": {
+  "name": "Porco, rabo, salgado, cru",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Braised_pig_tail.jpg?width=400",
+  "source": "Wikimedia Commons — CC0 — https://commons.wikimedia.org/wiki/File:Braised_pig_tail.jpg"
+ },
+ "438": {
+  "name": "Presunto, com capa de gordura",
+  "photo": "https://images.unsplash.com/photo-1524438418049-ab2acb7aa48f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "439": {
+  "name": "Presunto, sem capa de gordura",
+  "photo": "https://images.unsplash.com/photo-1524438418049-ab2acb7aa48f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "440": {
+  "name": "Quibe, assado",
+  "photo": "https://images.unsplash.com/photo-1786174044931-d395bf77e58e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "441": {
+  "name": "Quibe, cru",
+  "photo": "https://images.unsplash.com/photo-1786174044931-d395bf77e58e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "442": {
+  "name": "Quibe, frito",
+  "photo": "https://images.unsplash.com/photo-1786174044931-d395bf77e58e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "443": {
+  "name": "Salame",
+  "photo": "https://images.unsplash.com/photo-1460122109654-7e46ab4fc9b9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "444": {
+  "name": "Toucinho, cru",
+  "photo": "https://images.unsplash.com/photo-1694983361629-0363ab0d1b49?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "445": {
+  "name": "Toucinho, frito",
+  "photo": "https://images.unsplash.com/photo-1694983361629-0363ab0d1b49?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "446": {
+  "name": "Bebida láctea, pêssego",
+  "photo": "https://images.unsplash.com/photo-1694019835724-c8a1b92e37c7?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "447": {
+  "name": "Creme de Leite",
+  "photo": "https://images.unsplash.com/photo-1728994062543-74a1dc2c9392?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "448": {
+  "name": "Iogurte, natural",
+  "photo": "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "449": {
+  "name": "Iogurte, natural, desnatado",
+  "photo": "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "451": {
+  "name": "Iogurte, sabor morango",
+  "photo": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "452": {
+  "name": "Iogurte, sabor pêssego",
+  "photo": "https://images.unsplash.com/photo-1556909044-5c0e1da96641?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "453": {
+  "name": "Leite, condensado",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tin_of_condensed_milk.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Tin_of_condensed_milk.jpg"
+ },
+ "454": {
+  "name": "Leite, de cabra",
+  "photo": "https://images.unsplash.com/photo-1528750997573-59b89d56f4f7?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "455": {
+  "name": "Leite, de vaca, achocolatado",
+  "photo": "https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "456": {
+  "name": "Leite, de vaca, desnatado, pó",
+  "photo": "https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "459": {
+  "name": "Leite, de vaca, integral, pó",
+  "photo": "https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "460": {
+  "name": "Leite, fermentado",
+  "photo": "https://images.unsplash.com/photo-1719528809952-d613e546b18b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "461": {
+  "name": "Queijo, minas, frescal",
+  "photo": "https://images.unsplash.com/photo-1624806992066-5ffcf7ca186b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "462": {
+  "name": "Queijo, minas, meia cura",
+  "photo": "https://images.unsplash.com/photo-1624806992066-5ffcf7ca186b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "463": {
+  "name": "Queijo, mozarela",
+  "photo": "https://images.unsplash.com/photo-1594007654729-407eedc4be65?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "464": {
+  "name": "Queijo, parmesão",
+  "photo": "https://images.unsplash.com/photo-1729671971046-428d29acfa1f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "465": {
+  "name": "Queijo, pasteurizado",
+  "photo": "https://images.unsplash.com/photo-1683314573424-b0da0c795a07?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "466": {
+  "name": "Queijo, petit suisse, morango",
+  "photo": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "467": {
+  "name": "Queijo, prato",
+  "photo": "https://images.unsplash.com/photo-1683314573422-649a3c6ad784?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "468": {
+  "name": "Queijo, requeijão, cremoso",
+  "photo": "https://images.unsplash.com/photo-1663447170676-99f1ec83931a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "469": {
+  "name": "Queijo, ricota",
+  "photo": "https://images.unsplash.com/photo-1632200729570-1043effd1b77?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "470": {
+  "name": "Bebida isotônica, sabores variados",
+  "photo": "https://images.unsplash.com/photo-1649345867132-e8bd35bedf76?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "471": {
+  "name": "Café, infusão 10%",
+  "photo": "https://images.unsplash.com/photo-1610632380989-680fe40816c6?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "472": {
+  "name": "Cana, aguardente 1",
+  "photo": "https://images.unsplash.com/photo-1585155113372-6c1808141bf3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "473": {
+  "name": "Cana, caldo de",
+  "photo": "https://images.unsplash.com/photo-1585155113372-6c1808141bf3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "474": {
+  "name": "Cerveja, pilsen 2",
+  "photo": "https://images.unsplash.com/photo-1608270586620-248524c67de9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "475": {
+  "name": "Chá, erva-doce, infusão 5%",
+  "photo": "https://images.unsplash.com/photo-1569094753427-1c73873ee20e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "476": {
+  "name": "Chá, mate, infusão 5%",
+  "photo": "https://images.unsplash.com/photo-1662628325105-abdc437c2903?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "477": {
+  "name": "Chá, preto, infusão 5%",
+  "photo": "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "478": {
+  "name": "Coco, água de",
+  "photo": "https://images.unsplash.com/photo-1581453883350-288b2c19bea8?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "479": {
+  "name": "Refrigerante, tipo água tônica",
+  "photo": "https://images.unsplash.com/photo-1689599636973-e557d4e7d64a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "480": {
+  "name": "Refrigerante, tipo cola",
+  "photo": "https://images.unsplash.com/photo-1648569883125-d01072540b4c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "481": {
+  "name": "Refrigerante, tipo guaraná",
+  "photo": "https://images.unsplash.com/photo-1696739696220-8d2e27465662?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "482": {
+  "name": "Refrigerante, tipo laranja",
+  "photo": "https://images.unsplash.com/photo-1619241638225-14d56e47ae64?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "483": {
+  "name": "Refrigerante, tipo limão",
+  "photo": "https://images.unsplash.com/photo-1717439062391-1c2932e1c051?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "484": {
+  "name": "Omelete, de queijo",
+  "photo": "https://images.unsplash.com/photo-1510693206972-df098062cb71?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "485": {
+  "name": "Ovo, de codorna, inteiro, cru",
+  "photo": "https://images.unsplash.com/photo-1645218167710-356801f89a7b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "486": {
+  "name": "Ovo, de galinha, clara, cozida/10minutos",
+  "photo": "https://images.unsplash.com/photo-1639194335563-d56b83f0060c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "487": {
+  "name": "Ovo, de galinha, gema, cozida/10minutos",
+  "photo": "https://images.unsplash.com/photo-1639194335563-d56b83f0060c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "488": {
+  "name": "Ovo, de galinha, inteiro, cozido/10minutos",
+  "photo": "https://images.unsplash.com/photo-1639194335563-d56b83f0060c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "489": {
+  "name": "Ovo, de galinha, inteiro, cru",
+  "photo": "https://images.unsplash.com/photo-1639194335563-d56b83f0060c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "490": {
+  "name": "Ovo, de galinha, inteiro, frito",
+  "photo": "https://images.unsplash.com/photo-1639194335563-d56b83f0060c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "491": {
+  "name": "Achocolatado, pó",
+  "photo": "https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "492": {
+  "name": "Açúcar, cristal",
+  "photo": "https://images.unsplash.com/photo-1610219171722-87b3f4170557?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "493": {
+  "name": "Açúcar, mascavo",
+  "photo": "https://images.unsplash.com/photo-1610219171722-87b3f4170557?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "494": {
+  "name": "Açúcar, refinado",
+  "photo": "https://images.unsplash.com/photo-1610219171722-87b3f4170557?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "495": {
+  "name": "Chocolate, ao leite",
+  "photo": "https://images.unsplash.com/photo-1623660053975-cf75a8be0908?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "496": {
+  "name": "Chocolate, ao leite, com castanha do Pará",
+  "photo": "https://images.unsplash.com/photo-1623660053975-cf75a8be0908?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "497": {
+  "name": "Chocolate, ao leite, dietético",
+  "photo": "https://images.unsplash.com/photo-1623660053975-cf75a8be0908?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "498": {
+  "name": "Chocolate, meio amargo",
+  "photo": "https://images.unsplash.com/photo-1623660053975-cf75a8be0908?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "499": {
+  "name": "Cocada branca",
+  "photo": "https://images.unsplash.com/photo-1676364000560-eefe24b03c45?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "500": {
+  "name": "Doce, de abóbora, cremoso",
+  "photo": "https://images.unsplash.com/photo-1729182808229-9a688478872c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "501": {
+  "name": "Doce, de leite, cremoso",
+  "photo": "https://images.unsplash.com/photo-1729673520849-263dbc8e0fc3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "502": {
+  "name": "Geléia, mocotó, natural",
+  "photo": "https://images.unsplash.com/photo-1645871317023-00ca188755de?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "503": {
+  "name": "Glicose de milho",
+  "photo": "https://images.unsplash.com/photo-1568657704598-602700bd9694?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "504": {
+  "name": "Maria mole",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Maria_mole_dessert.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Maria_mole_dessert.jpg"
+ },
+ "505": {
+  "name": "Maria mole, coco queimado",
+  "photo": "https://images.unsplash.com/photo-1617253426949-94541a3e3353?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "506": {
+  "name": "Marmelada",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dulce_de_membrillo.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Dulce_de_membrillo.jpg"
+ },
+ "507": {
+  "name": "Mel, de abelha",
+  "photo": "https://images.unsplash.com/photo-1587049352851-8d4e89133924?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "508": {
+  "name": "Melado",
+  "photo": "https://images.unsplash.com/photo-1645871304651-5932ab1a86f6?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "509": {
+  "name": "Quindim",
+  "photo": "https://images.unsplash.com/photo-1622814651041-b9a3c54d60ab?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "510": {
+  "name": "Rapadura",
+  "photo": "https://images.unsplash.com/photo-1559477882-f1a7c5931735?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "511": {
+  "name": "Café, pó, torrado",
+  "photo": "https://images.unsplash.com/photo-1610632380989-680fe40816c6?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "512": {
+  "name": "Capuccino, pó",
+  "photo": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "513": {
+  "name": "Fermento em pó, químico",
+  "photo": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "514": {
+  "name": "Fermento, biológico, levedura, tablete",
+  "photo": "https://images.unsplash.com/photo-1533782654613-826a072dd6f3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "515": {
+  "name": "Gelatina, sabores variados, pó",
+  "photo": "https://images.unsplash.com/photo-1607813507428-ea507f5949b9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "518": {
+  "name": "Shoyu",
+  "photo": "https://images.unsplash.com/photo-1499126167718-c87f5c1387e8?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "519": {
+  "name": "Tempero a base de sal",
+  "photo": "https://images.unsplash.com/photo-1716816211590-c15a328a5ff0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "520": {
+  "name": "Azeitona, preta, conserva",
+  "photo": "https://images.unsplash.com/photo-1591122523233-22037c1dec9f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "521": {
+  "name": "Azeitona, verde, conserva",
+  "photo": "https://images.unsplash.com/photo-1591122523233-22037c1dec9f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "522": {
+  "name": "Chantilly, spray, com gordura vegetal",
+  "photo": "https://images.unsplash.com/photo-1665336586799-fbf286fde067?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "523": {
+  "name": "Leite, de coco",
+  "photo": "https://images.unsplash.com/photo-1560769680-ba2f3767c785?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "524": {
+  "name": "Maionese, tradicional com ovos",
+  "photo": "https://images.unsplash.com/photo-1562114808-b4b33cf60f4f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "525": {
+  "name": "Acarajé",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Acaraj%C3%A9_2.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Acaraj%C3%A9_2.jpg"
+ },
+ "526": {
+  "name": "Arroz carreteiro",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Arroz_Carreteiro.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Arroz_Carreteiro.jpg"
+ },
+ "527": {
+  "name": "Baião de dois, arroz e feijão-de-corda",
+  "photo": "https://images.unsplash.com/photo-1516714435131-44d6b64dc6a2?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "528": {
+  "name": "Barreado",
+  "photo": "https://images.unsplash.com/photo-1664741662725-bd131742b7b7?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "529": {
+  "name": "Bife à cavalo, com contra filé",
+  "photo": "https://images.unsplash.com/photo-1713742000867-404a4a32dd72?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "530": {
+  "name": "Bolinho de arroz",
+  "photo": "https://images.unsplash.com/photo-1613764816537-a43baeb559c1?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "531": {
+  "name": "Camarão à baiana",
+  "photo": "https://images.unsplash.com/photo-1659951226926-a75791782250?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "532": {
+  "name": "Charuto, de repolho",
+  "photo": "https://images.unsplash.com/photo-1622220736031-714bcc9f96b0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "533": {
+  "name": "Cuscuz, de milho, cozido com sal",
+  "photo": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "534": {
+  "name": "Cuscuz, paulista",
+  "photo": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "535": {
+  "name": "Cuxá, molho",
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Cux%C3%A1_%28tentativa%29.jpg?width=400",
+  "source": "Wikimedia Commons — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cux%C3%A1_%28tentativa%29.jpg"
+ },
+ "536": {
+  "name": "Dobradinha",
+  "photo": "https://images.unsplash.com/photo-1519699788450-ad34386a3bfc?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "537": {
+  "name": "Estrogonofe de carne",
+  "photo": "https://images.unsplash.com/photo-1644592219048-5c070fd3c91c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "538": {
+  "name": "Estrogonofe de frango",
+  "photo": "https://images.unsplash.com/photo-1570549986390-6bd150ac3515?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "539": {
+  "name": "Feijão tropeiro mineiro",
+  "photo": "https://images.unsplash.com/photo-1602873520153-ec56ca3c205b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "540": {
+  "name": "Feijoada",
+  "photo": "https://images.unsplash.com/photo-1647545401750-6dd5539879ac?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "541": {
+  "name": "Frango, com açafrão",
+  "photo": "https://images.unsplash.com/photo-1768729340925-2749ecdc211c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "542": {
+  "name": "Macarrão, molho bolognesa",
+  "photo": "https://images.unsplash.com/photo-1622973536968-3ead9e780960?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "543": {
+  "name": "Maniçoba",
+  "photo": "https://images.unsplash.com/photo-1608500219063-e5164085cd6f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "544": {
+  "name": "Quibebe",
+  "photo": "https://images.unsplash.com/photo-1634977961336-0a9237b8a064?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "545": {
+  "name": "Salada, de legumes, com maionese",
+  "photo": "https://images.unsplash.com/photo-1607532941433-304659e8198a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "546": {
+  "name": "Salada, de legumes, cozida no vapor",
+  "photo": "https://images.unsplash.com/photo-1607532941433-304659e8198a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "547": {
+  "name": "Salpicão, de frango",
+  "photo": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "548": {
+  "name": "Sarapatel",
+  "photo": "https://images.unsplash.com/photo-1608500219063-e5164085cd6f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "549": {
+  "name": "Tabule",
+  "photo": "https://images.unsplash.com/photo-1594040815645-5442fb6d48f6?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "550": {
+  "name": "Tacacá",
+  "photo": "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "551": {
+  "name": "Tapioca, com manteiga",
+  "photo": "https://images.unsplash.com/photo-1734056650036-7002ede7b8f8?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "552": {
+  "name": "Tucupi, com pimenta-de-cheiro",
+  "photo": "https://images.unsplash.com/photo-1734772257288-d53770c7707f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "553": {
+  "name": "Vaca atolada",
+  "photo": "https://images.unsplash.com/photo-1664741662725-bd131742b7b7?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "554": {
+  "name": "Vatapá",
+  "photo": "https://images.unsplash.com/photo-1608500218861-01091cdc501e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "555": {
+  "name": "Virado à paulista",
+  "photo": "https://images.unsplash.com/photo-1626379907504-327b925f4b79?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "556": {
+  "name": "Yakisoba",
+  "photo": "https://images.unsplash.com/photo-1624904025321-24e2f17d06ce?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "557": {
+  "name": "Amendoim, grão, cru",
+  "photo": "https://images.unsplash.com/photo-1549978113-29eb25c8177f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "558": {
+  "name": "Amendoim, torrado, salgado",
+  "photo": "https://images.unsplash.com/photo-1549978113-29eb25c8177f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "559": {
+  "name": "Ervilha, em vagem",
+  "photo": "https://images.unsplash.com/photo-1592394533824-9440e5d68530?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "560": {
+  "name": "Ervilha, enlatada, drenada",
+  "photo": "https://images.unsplash.com/photo-1592394533824-9440e5d68530?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "561": {
+  "name": "Feijão, carioca, cozido",
+  "photo": "https://images.unsplash.com/photo-1513868853742-e7fb786265db?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "562": {
+  "name": "Feijão, carioca, cru",
+  "photo": "https://images.unsplash.com/photo-1513868853742-e7fb786265db?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "563": {
+  "name": "Feijão, fradinho, cozido",
+  "photo": "https://images.unsplash.com/photo-1515347272087-685ce5a1fc8b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "564": {
+  "name": "Feijão, fradinho, cru",
+  "photo": "https://images.unsplash.com/photo-1515347272087-685ce5a1fc8b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "565": {
+  "name": "Feijão, jalo, cozido",
+  "photo": "https://images.unsplash.com/photo-1513868853742-e7fb786265db?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "566": {
+  "name": "Feijão, jalo, cru",
+  "photo": "https://images.unsplash.com/photo-1613728913084-090a0d106c3a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "567": {
+  "name": "Feijão, preto, cozido",
+  "photo": "https://images.unsplash.com/photo-1709229851054-a09c8f7bd7e3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "568": {
+  "name": "Feijão, preto, cru",
+  "photo": "https://images.unsplash.com/photo-1709229851054-a09c8f7bd7e3?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "569": {
+  "name": "Feijão, rajado, cozido",
+  "photo": "https://images.unsplash.com/photo-1765144815957-6bc44c13fc2c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "570": {
+  "name": "Feijão, rajado, cru",
+  "photo": "https://images.unsplash.com/photo-1765144815957-6bc44c13fc2c?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "571": {
+  "name": "Feijão, rosinha, cozido",
+  "photo": "https://images.unsplash.com/photo-1763476896686-c02ddb083353?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "572": {
+  "name": "Feijão, rosinha, cru",
+  "photo": "https://images.unsplash.com/photo-1763476896686-c02ddb083353?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "573": {
+  "name": "Feijão, roxo, cozido",
+  "photo": "https://images.unsplash.com/photo-1613758235402-745466bb7efe?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "574": {
+  "name": "Feijão, roxo, cru",
+  "photo": "https://images.unsplash.com/photo-1613758235402-745466bb7efe?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "575": {
+  "name": "Grão-de-bico, cru",
+  "photo": "https://images.unsplash.com/photo-1644432757699-bb5a01e8fb0e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "576": {
+  "name": "Guandu, cru",
+  "photo": "https://images.unsplash.com/photo-1782085168764-a78958bfc794?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "577": {
+  "name": "Lentilha, cozida",
+  "photo": "https://images.unsplash.com/photo-1708436477916-f97964f3ccf1?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "578": {
+  "name": "Lentilha, crua",
+  "photo": "https://images.unsplash.com/photo-1708436477916-f97964f3ccf1?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "579": {
+  "name": "Paçoca, amendoim",
+  "photo": "https://images.unsplash.com/photo-1682528565154-8e44ebd757e1?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "580": {
+  "name": "Pé-de-moleque, amendoim",
+  "photo": "https://images.unsplash.com/photo-1772984959639-54284678b805?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "581": {
+  "name": "Soja, farinha",
+  "photo": "https://images.unsplash.com/photo-1639843606783-b2f9c50a7468?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "582": {
+  "name": "Soja, extrato solúvel, natural, fluido",
+  "photo": "https://images.unsplash.com/photo-1639843606783-b2f9c50a7468?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "583": {
+  "name": "Soja, extrato solúvel, pó",
+  "photo": "https://images.unsplash.com/photo-1639843606783-b2f9c50a7468?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "584": {
+  "name": "Soja, queijo (tofu)",
+  "photo": "https://images.unsplash.com/photo-1639843606783-b2f9c50a7468?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "585": {
+  "name": "Tremoço, cru",
+  "photo": "https://images.unsplash.com/photo-1599249478506-ae175f801b1e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "586": {
+  "name": "Tremoço, em conserva",
+  "photo": "https://images.unsplash.com/photo-1599249478506-ae175f801b1e?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "587": {
+  "name": "Amêndoa, torrada, salgada",
+  "photo": "https://images.unsplash.com/photo-1608797178974-15b35a64ede9?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "588": {
+  "name": "Castanha-de-caju, torrada, salgada",
+  "photo": "https://images.unsplash.com/photo-1726771517475-e7acdd34cd8a?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "589": {
+  "name": "Castanha-do-Brasil, crua",
+  "photo": "https://images.unsplash.com/photo-1614807618553-35332e4de00d?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "590": {
+  "name": "Coco, cru",
+  "photo": "https://images.unsplash.com/photo-1581453883350-288b2c19bea8?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "592": {
+  "name": "Farinha, de mesocarpo de babaçu, crua",
+  "photo": "https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "593": {
+  "name": "Gergelim, semente",
+  "photo": "https://images.unsplash.com/photo-1628317321557-68729bee6644?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "594": {
+  "name": "Linhaça, semente",
+  "photo": "https://images.unsplash.com/photo-1642497393790-c5751b818e1b?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "595": {
+  "name": "Pinhão, cozido",
+  "photo": "https://images.unsplash.com/photo-1589752881818-337a265572df?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "596": {
+  "name": "Pupunha, cozida",
+  "photo": "https://images.unsplash.com/photo-1629284320201-f03e8c0a03e1?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ },
+ "597": {
+  "name": "Noz, crua",
+  "photo": "https://images.unsplash.com/photo-1524593656068-fbac72624bb0?w=400&h=400&fit=crop&q=80",
+  "source": "Unsplash"
+ }
+}

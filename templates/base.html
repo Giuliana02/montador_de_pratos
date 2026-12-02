@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Montador de Pratos{% endblock %}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="{{ url_for('home') }}">Montador de Pratos</a>
+  <nav class="menu" aria-label="Menu principal">
+    <a href="{{ url_for('categories') }}">Categorias</a>
+    <a href="{{ url_for('find') }}">Buscar</a>
+    <a href="{{ url_for('plate_page') }}">Meu prato</a>
+  </nav>
+  <a class="pilula" href="{{ url_for('plate_page') }}">Meu prato · {{ plate_count }} {{ 'item' if plate_count == 1 else 'itens' }} · {{ plate_kcal }} kcal</a>
+</header>
+
+<main>
+{% block content %}{% endblock %}
+</main>
+
+<footer class="rodape">
+  <span>Dados: TACO 4ª ed. (NEPA/UNICAMP, 2011)</span>
+  <span>Fotos: Unsplash, Wikimedia Commons e TudoGostoso</span>
+  <span>Árvore de alimentos e funções recursivas em Python</span>
+</footer>
+<script>
+// Depois de clicar em "Adicionar", a página recarrega.
+// Este script guarda a posição da rolagem antes e volta para ela depois,
+// e mostra um aviso rápido com o nome do alimento.
+document.querySelectorAll("form.adicionar").forEach(function (form) {
+  form.addEventListener("submit", function () {
+    sessionStorage.setItem("rolagem", window.scrollY);
+    sessionStorage.setItem("pagina", location.pathname + location.search);
+    sessionStorage.setItem("aviso", form.dataset.nome);
+  });
+});
+
+var rolagem = sessionStorage.getItem("rolagem");
+if (rolagem !== null && sessionStorage.getItem("pagina") === location.pathname + location.search) {
+  window.scrollTo(0, Number(rolagem));
+}
+var aviso = sessionStorage.getItem("aviso");
+if (aviso) {
+  var caixa = document.createElement("div");
+  caixa.className = "toast";
+  caixa.setAttribute("role", "status");
+  caixa.textContent = "✔ " + aviso + " foi para o prato";
+  document.body.appendChild(caixa);
+  setTimeout(function () { caixa.style.opacity = "0"; }, 2200);
+  setTimeout(function () { caixa.remove(); }, 2700);
+}
+sessionStorage.removeItem("rolagem");
+sessionStorage.removeItem("aviso");
+</script>
+</body>
+</html>

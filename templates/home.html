@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="heroi largura">
+  <div class="heroi-texto">
+    <p class="sobretitulo">TABELA TACO · 591 ALIMENTOS</p>
+    <h1>Monte um prato equilibrado, alimento por alimento.</h1>
+    <p class="lead">Escolha o que vai no prato, diga quantos gramas (ou quantos ovos) e veja na hora as calorias, a proteína, o carboidrato e a fibra.</p>
+    <div class="acoes">
+      <a class="botao" href="{{ url_for('categories') }}">Montar meu prato</a>
+      <a href="{{ url_for('find') }}">ou buscar um alimento →</a>
+    </div>
+  </div>
+  <div class="heroi-prato">
+    {% set fotos = plate['items'][:4] %}
+    {% if fotos|length == 4 %}
+      {% for item in fotos %}
+      <figure class="bola"><img src="{{ item.photo }}" alt="{{ item.name }}"><figcaption>{{ item.name.split(',')[0] }} · {{ item.grams }} g</figcaption></figure>
+      {% endfor %}
+    {% else %}
+      {% for cat in categories[:4] %}{% set ex = cat.examples[0] %}
+      <figure class="bola"><img src="{{ ex.photo }}" alt="{{ ex.name }}"><figcaption>{{ cat.name }}</figcaption></figure>
+      {% endfor %}
+    {% endif %}
+  </div>
+</section>
+
+<section class="faixa">
+  <div class="largura com-menu">
+    <nav class="menu-lateral" aria-label="Menu do montador">
+      <p class="menu-titulo">Menu</p>
+      <a href="{{ url_for('categories') }}"><span>1</span>Ver categorias</a>
+      <a href="{{ url_for('find') }}"><span>2</span>Buscar alimento</a>
+      <a href="{{ url_for('categories') }}"><span>3</span>Adicionar ao prato</a>
+      <a href="{{ url_for('plate_page') }}"><span>4</span>Ver meu prato</a>
+      <a href="{{ url_for('plate_page') }}"><span>5</span>Remover alimento</a>
+    </nav>
+    <div class="conteudo">
+      <h2>Escolha por categoria</h2>
+      <div class="grade-categorias">
+        {% for cat in categories %}
+        <a class="categoria {{ 'grande' if loop.first }}" href="{{ url_for('categories', path=cat.name) }}">
+          <img src="{{ cat.examples[0].photo }}" alt="">
+          <span class="categoria-nome">{{ cat.name }}</span>
+          <span class="detalhe">{{ cat.count }} alimento{{ "s" if cat.count != 1 }}</span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="largura bloco">
+  <h2>Seu prato agora</h2>
+  {% if plate['items'] %}
+    {% include "_plate_summary.html" %}
+  {% else %}
+    <p class="lead">Seu prato está vazio. Comece pelas <a href="{{ url_for('categories') }}">categorias</a> ou pela <a href="{{ url_for('find') }}">busca</a>.</p>
+  {% endif %}
+</section>
+
+<section class="faixa-terracota">
+  <div class="largura linha">
+    <h2>Pronto para montar o seu?</h2>
+    <a class="botao claro" href="{{ url_for('categories') }}">Começar agora</a>
+  </div>
+</section>
+{% endblock %}
