@@ -10,7 +10,6 @@ PHOTOS_PATH = PROJECT_FOLDER / "data" / "food_photos.json"
 
 
 def load_foods():  # Abre o foods.json e devolve a lista com todos os alimentos.
-    # Alimentos sem caloria (energy_kcal vazia) ficam de fora.
     with open(JSON_PATH, encoding="utf-8") as file:
         # encoding="utf-8" serve para ler os acentos das palavras dos alimentos corretamente
         all_foods = json.load(file)
@@ -23,7 +22,7 @@ def load_foods():  # Abre o foods.json e devolve a lista com todos os alimentos.
 
 
 def load_photos(): # le a foto de cada alimento em guarda em data 
-    # Devolve um dicionário: id do alimento (texto) → endereço da foto.
+    # Devolve um dicionário: id do alimento + link da foto
     with open(PHOTOS_PATH, encoding="utf-8") as file:
         data = json.load(file)
 
