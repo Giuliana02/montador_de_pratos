@@ -1,4 +1,4 @@
-class Node:
+class Node: #molde dos nós
     def __init__(self, name, data=None):
         self.name = name        # o que o nó representa
         self.data = data        # dicionário do alimento (só nas folhas)
