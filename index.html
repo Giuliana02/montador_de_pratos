@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Montador de Pratos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+<link rel="stylesheet" href="./static/style.css">
+<script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#/">Montador de Pratos</a>
+  <nav class="menu" aria-label="Menu principal">
+    <a href="#/categorias">Categorias</a>
+    <a href="#/buscar">Buscar</a>
+    <a href="#/prato">Meu prato</a>
+  </nav>
+  <a class="pilula" id="pilula" href="#/prato">Meu prato</a>
+</header>
+
+<main id="app"></main>
+
+<div id="carregando" role="status">
+  <p class="carregando-marca">Montador de Pratos</p>
+  <div class="carregando-prato" aria-hidden="true"></div>
+  <p>Preparando a cozinha…</p>
+  <p class="detalhe">O Python está sendo carregado no seu navegador. Na primeira visita isso leva alguns segundos.</p>
+</div>
+
+<div id="toast" class="toast-fixo" role="status" aria-live="polite"></div>
+
+<footer class="rodape">
+  <span>Dados: TACO 4ª ed. (NEPA/UNICAMP, 2011)</span>
+  <span>Fotos: Unsplash, Wikimedia Commons, TudoGostoso e YouTube</span>
+  <span>Árvore de alimentos e funções recursivas em Python · rodando com PyScript</span>
+</footer>
+
+<!-- O programa em Python que monta as páginas -->
+<script type="py" src="./app.py" config="./pyscript.toml"></script>
+</body>
+</html>

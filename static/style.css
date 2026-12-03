@@ -132,3 +132,13 @@ button.link { background: none; border: none; color: var(--terracota-escuro); te
   .categoria.grande { grid-row: auto; }
   .categoria.grande img { height: 170px; }
 }
+
+/* Tela de "carregando" (versão do GitHub Pages) */
+#carregando { position: fixed; inset: 0; z-index: 20; background: var(--creme); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; padding: 24px; }
+.carregando-marca { font-family: Fraunces, serif; font-size: 34px; font-weight: 600; color: var(--terracota); margin: 0; }
+.carregando-prato { width: 110px; height: 110px; border-radius: 50%; border: 10px solid #efe6d6; background: conic-gradient(var(--terracota) 0 30%, #e8d9bd 30% 65%, var(--salvia) 65% 100%); animation: girar 1.6s linear infinite; box-shadow: 0 8px 20px rgba(31, 29, 27, 0.15); }
+@keyframes girar { to { transform: rotate(360deg); } }
+
+/* Aviso rápido (versão do GitHub Pages) */
+.toast-fixo { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); background: var(--tinta); color: #fff; padding: 14px 22px; border-radius: 999px; font-weight: 700; box-shadow: 0 8px 24px rgba(0,0,0,0.2); z-index: 10; opacity: 0; pointer-events: none; transition: opacity 0.4s; }
+.toast-fixo.visivel { opacity: 1; }

@@ -1,0 +1,11 @@
+# Arquivos que o PyScript copia para dentro do Python do navegador
+[files]
+"./src/tree.py" = "./src/tree.py"
+"./src/food_data.py" = "./src/food_data.py"
+"./src/classification.py" = "./src/classification.py"
+"./src/recursion.py" = "./src/recursion.py"
+"./src/plate.py" = "./src/plate.py"
+"./src/measures.py" = "./src/measures.py"
+"./src/drawing.py" = "./src/drawing.py"
+"./data/foods.json" = "./data/foods.json"
+"./data/food_photos.json" = "./data/food_photos.json"

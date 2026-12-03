@@ -34,7 +34,16 @@ Instale as dependências (só uma vez):
 python -m pip install -r requirements.txt
 ```
 
-### Versão com interface (site)
+### Versão on-line (GitHub Pages)
+
+Acesse: **https://giuliana02.github.io/montador_de_pratos/**
+
+Não precisa instalar nada. A página usa o **PyScript**, que roda o Python
+dentro do navegador: a árvore, a busca recursiva, a classificação e o
+cálculo do prato são os mesmos arquivos da pasta `src`. Na primeira visita,
+o carregamento leva alguns segundos.
+
+### Versão com interface no seu computador (Flask)
 
 ```
 python web.py
@@ -89,13 +98,17 @@ montado_pratos/
 │   ├── classification.py   # decide a categoria e monta a árvore
 │   ├── recursion.py        # funções recursivas: display, count_foods e search
 │   ├── plate.py            # classe Plate: soma os nutrientes do prato
-│   └── measures.py         # medidas caseiras (1 ovo ≈ 50 g)
+│   ├── measures.py         # medidas caseiras (1 ovo ≈ 50 g)
+│   └── drawing.py          # desenho do prato com as fotos
 ├── templates/              # as páginas HTML do site
 ├── static/style.css        # cores, fontes e layout do site
 ├── tests/
 │   ├── conftest.py         # configuração do pytest
 │   ├── test_project.py     # 16 testes da lógica
 │   └── test_web.py         # 5 testes do site
+├── index.html              # página do GitHub Pages (PyScript)
+├── app.py                  # Python que monta as páginas dentro do navegador
+├── pyscript.toml           # arquivos que o PyScript carrega (src e data)
 ├── web.py                  # o site (Flask): liga o HTML ao código Python
 ├── main.py                 # menu interativo no terminal
 ├── requirements.txt
