@@ -15,8 +15,7 @@ NUTRIENTS = [
 PLATE_CATEGORIES = ["Proteínas", "Carboidratos", "Fibras"]
 
 
-def amount(food, grams, key):
-    """Quanto de um nutriente existe na porção (regra de três)."""
+def amount(food, grams, key): #Quanto de um nutriente existe na porção (regra de três)
     factor = grams / food["reference_g"]
     return value(food, key) * factor
 
@@ -37,8 +36,7 @@ class Plate:
             result += amount(food, grams, key)
         return result
 
-    def calories_by_macro(self):
-        """Porcentagem das calorias que vem de proteína, carboidrato e gordura."""
+    def calories_by_macro(self): #Porcentagem das calorias que vem de proteína, carboidrato e gordura
         protein_kcal = self.total("protein_g") * 4
         carb_kcal = self.total("carbohydrate_g") * 4
         fat_kcal = self.total("fat_g") * 9
@@ -53,8 +51,7 @@ class Plate:
             "Gordura": fat_kcal / total * 100,
         }
 
-    def missing_categories(self):
-        """Lista as categorias (Proteínas, Carboidratos, Fibras) que o prato não tem."""
+    def missing_categories(self): #classificar os tens e falar oque falta 
         present = []
         for food, grams in self.items:
             present.append(classify(food))
@@ -65,8 +62,7 @@ class Plate:
                 missing.append(category)
         return missing
 
-    def show(self):
-        """Imprime o prato: itens, totais, origem das calorias e avaliação."""
+    def show(self): #Imprime o prato: itens, totais, origem das calorias e avaliação
         print("=" * 50)
         print(self.name.upper())
         print("=" * 50)
@@ -75,26 +71,27 @@ class Plate:
             print("O prato está vazio.")
             return
 
+
+        #imprime na tela o relatório do prato no terminal 
         print("Itens:")
-        for food, grams in self.items:
+        for food, grams in self.items: #percores cada par (alimento, grama)
             kcal = amount(food, grams, "energy_kcal")
             print(f"  {grams:>5.0f} g  {food['name']:<40} {kcal:>6.0f} kcal")
 
         print()
         print("Totais:")
-        for key, label, unit in NUTRIENTS:
+        for key, label, unit in NUTRIENTS: #percorre a lista nutrientes
             print(f"  {label:<12} {self.total(key):>8.1f} {unit}")
-
+             # pra cada nutriente self.total(key) soma quanto dele existe no prato
+        
         print()
         print("De onde vêm as calorias:")
         for macro, percentage in self.calories_by_macro().items():
             print(f"  {macro:<12} {percentage:>5.0f} %")
 
         print()
-        missing = self.missing_categories()
+        missing = self.missing_categories() # vai imprimir oq falta no prato
         if missing:
             print("⚠ Falta no prato:", ", ".join(missing))
         else:
             print("✔ Prato equilibrado: tem proteína, carboidrato e fibra!")
-    plate2.add(get_food("Frango, peito, sem pele, grelhado"), 120)
-    plate2.show()
