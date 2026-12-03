@@ -5,7 +5,7 @@ from food_data import load_foods, value #importa as funções
 PROTEIN_GROUPS = ["Carnes", "Ovos", "Pescados"]
 
 
-def classify(food): #Decide em qual categoria principal o alimento entrar 
+def classify(food): #Decide a categoria do alimento
     group = food["group"] #classifica e monta a arvore 
 
     # Regra 1: frutas, verduras e hortaliças vão para Fibras
@@ -28,7 +28,7 @@ def classify(food): #Decide em qual categoria principal o alimento entrar
             if group_name in group: # o alimento tem que ser do grupo proteinas 
                 return "Proteínas"
 
-    # Regra 3: o que vence decide a categoria
+    # Regra 3: se não for a pergunta anterior - o alimento vai para o macro que tiver +Kcal
     if highest == 0:
         return "Outros"          # ex.: sal, água, café sem açúcar
     if highest == protein_kcal:
