@@ -42,12 +42,15 @@ def count_foods(node):
 
 
 def search(node, term):
-    # Devolve uma lista com os alimentos cujo nome contém o termo.
+    # Devolve uma lista com os alimentos cujo nome contém TODAS as palavras do termo
+    # (assim "arroz integral" acha "Arroz, integral, cozido").
     # Alimentos crus que não se comem crus ficam de fora.
     found = []
 
     if node.is_leaf():                # caso base: é um alimento
-        if term.lower() in node.name.lower() and not hide_from_search(node.data):
+        name = node.name.lower()
+        words = term.lower().split()
+        if all(word in name for word in words) and not hide_from_search(node.data):
             found.append(node)
         return found
 

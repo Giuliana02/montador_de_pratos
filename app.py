@@ -77,7 +77,7 @@ def food_card(food):
     <p class="detalhe">{round(value(food, "energy_kcal"))} kcal / 100 g · {esc(classify(food))}</p>
     <form class="adicionar" data-id="{food["id"]}">
       <label class="quantidade"><span class="sr">Quantidade</span>
-        <input type="text" inputmode="decimal" name="quantity" placeholder="{placeholder}" required></label>
+        <input type="text" inputmode="decimal" name="quantity" value="{placeholder}" required></label>
       {unit}
       <button type="submit">Adicionar</button>
     </form>
@@ -411,7 +411,7 @@ def start():
 
     def on_click(event):
         target = event.target.closest("[data-remover], [data-limpar]")
-        if target is None:
+        if not target or not hasattr(target, "hasAttribute"):   # clicou fora dos botões (o JavaScript devolve null)
             return
         if target.hasAttribute("data-remover"):
             index = int(target.getAttribute("data-remover"))

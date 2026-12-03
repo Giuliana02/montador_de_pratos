@@ -13,7 +13,7 @@
       <input type="hidden" name="food_id" value="{{ food.id }}">
       <label class="quantidade">
         <span class="sr">Quantidade</span>
-        <input type="text" inputmode="decimal" name="quantity" placeholder="{{ '1' if food.measure else '100' }}" required>
+        <input type="text" inputmode="decimal" name="quantity" value="{{ '1' if food.measure else '100' }}" required>
       </label>
       {% if food.measure %}
       <select name="mode" aria-label="Unidade">
