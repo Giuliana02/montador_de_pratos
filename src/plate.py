@@ -96,32 +96,5 @@ class Plate:
             print("⚠ Falta no prato:", ", ".join(missing))
         else:
             print("✔ Prato equilibrado: tem proteína, carboidrato e fibra!")
-
-
-# Teste rápido: só roda quando você executa ESTE arquivo
-if __name__ == "__main__":
-    from classification import build_tree
-    from food_data import load_foods
-    from recursion import search
-
-    root = build_tree(load_foods())
-
-    def get_food(name):
-        """Busca na árvore e devolve o dicionário do primeiro alimento encontrado."""
-        results = search(root, name)
-        if not results:
-            print("Não encontrei:", name)
-            return None
-        return results[0].data
-
-    plate = Plate("Almoço de teste")
-    plate.add(get_food("Arroz, integral, cozido"), 150)
-    plate.add(get_food("Feijão, carioca, cozido"), 100)
-    plate.add(get_food("Frango, peito, sem pele, grelhado"), 120)
-    plate.add(get_food("Alface, crespa, crua"), 30)
-    plate.show()
-
-    print()
-    plate2 = Plate("Prato sem salada")
     plate2.add(get_food("Frango, peito, sem pele, grelhado"), 120)
     plate2.show()
