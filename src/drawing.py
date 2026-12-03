@@ -1,9 +1,7 @@
 import math
 
 
-def plate_drawing(items, size=440):
-    """Desenho do prato visto de cima: cada alimento vira uma fatia,
-    do tamanho proporcional aos gramas, preenchida com a foto real."""
+def plate_drawing(items, size=440): #Desenho do prato visto de cima: cada alimento vira uma fatia, do tamanho proporcional aos gramas, preenchida com a foto real.
     center = size / 2
     radius = size * 0.36                 # a parte do prato onde fica a comida
     total = sum(item["grams"] for item in items) or 1
