@@ -1,4 +1,4 @@
-# Dados: TACO 4ª ed. (NEPA/UNICAMP, 2011), via github.com/raulfdm/taco-api
+# Dados da TACO 4ª ed. (NEPA/UNICAMP, 2011), via github.com/raulfdm/taco-api
 import json
 from pathlib import Path
 
@@ -9,11 +9,10 @@ JSON_PATH = PROJECT_FOLDER / "data" / "foods.json"
 PHOTOS_PATH = PROJECT_FOLDER / "data" / "food_photos.json"
 
 
-def load_foods():
-    # Abre o foods.json e devolve a lista com todos os alimentos.
-    # encoding="utf-8" serve para ler os acentos das palavras dos alimentos corretamente
+def load_foods():  # Abre o foods.json e devolve a lista com todos os alimentos.
     # Alimentos sem caloria (energy_kcal vazia) ficam de fora.
     with open(JSON_PATH, encoding="utf-8") as file:
+        # encoding="utf-8" serve para ler os acentos das palavras dos alimentos corretamente
         all_foods = json.load(file)
 
     foods = []
@@ -23,41 +22,22 @@ def load_foods():
     return foods
 
 
-def load_photos():
+def load_photos(): # le a foto de cada alimento em guarda em data 
     # Devolve um dicionário: id do alimento (texto) → endereço da foto.
     with open(PHOTOS_PATH, encoding="utf-8") as file:
         data = json.load(file)
 
-    photos = {}
+    photos = {} # dicionario vazio 
     for food_id, info in data.items():
-        photos[food_id] = info["photo"]
-    return photos
+        #percorre o data
+        photos[food_id] = info["photo"] 
+        #pega só o link da foto, guarda no novo dicionario, usando o Id do alimento como chave 
+    return photos 
 
 
-def value(food, key):
-    # Devolve o valor de um nutriente como número.
+def value(food, key): #  lê um nutriente, devolve o valor como número.
     # Se o valor estiver vazio (None) ou for texto (ex.: "Tr"), devolve 0.0.
     number = food["nutrients"].get(key)
     if isinstance(number, (int, float)):
         return float(number)
     return 0.0
-
-
-# Teste rápido: só roda quando você executa ESTE arquivo
-if __name__ == "__main__":
-    foods = load_foods()
-    print("Total de alimentos:", len(foods))    # deve mostrar 591
-
-    first = foods[0]
-    print("Primeiro alimento:", first["name"])
-    print("Energia (kcal):", value(first, "energy_kcal"))
-    print("Proteína (g):", value(first, "protein_g"))
-
-    # Conta quantos alimentos têm algum nutriente vazio
-    with_empty = 0
-    for food in foods:
-        for number in food["nutrients"].values():
-            if not isinstance(number, (int, float)):
-                with_empty += 1
-                break
-    print("Alimentos com algum valor vazio:", with_empty)

@@ -1,30 +1,31 @@
-from tree import Node
-from food_data import load_foods, value
+from tree import Node #importa a classe
+from food_data import load_foods, value #importa as funções 
 
 # Grupos da TACO que são fontes de proteína animal
 PROTEIN_GROUPS = ["Carnes", "Ovos", "Pescados"]
 
 
-def classify(food):
-    """Decide em qual categoria principal o alimento entra."""
-    group = food["group"]
+def classify(food): #Decide em qual categoria principal o alimento entrar 
+    group = food["group"] #classifica e monta a arvore 
 
     # Regra 1: frutas, verduras e hortaliças vão para Fibras
     if "Frutas" in group or "Verduras" in group:
         return "Fibras"
 
-    # Regra 2: calorias que vêm de cada macronutriente
-    protein_kcal = value(food, "protein_g") * 4
-    carb_kcal = value(food, "carbohydrate_g") * 4
-    fat_kcal = value(food, "fat_g") * 9
+    # Regra 2: calcula quantas calorias que vêm de cada macronutriente
+    protein_kcal = value(food, "protein_g") * 4 #multiplica as gramas da proteina
+    carb_kcal = value(food, "carbohydrate_g") * 4 #multiplica as gramas do carboidrato 
+    fat_kcal = value(food, "fat_g") * 9 #multiplica as gramas da gordura 
 
     highest = max(protein_kcal, carb_kcal, fat_kcal)
 
     # Regra extra: carnes, ovos e peixes com bastante proteína contam como Proteínas
+    # Pra ser proteina tem que passar em 2 condições 
     total = protein_kcal + carb_kcal + fat_kcal
-    if total > 0 and protein_kcal / total >= 0.25:
+    if total > 0 and protein_kcal / total >= 0.25: 
+        # proteina tem que dar pelo menos 25% das calorias
         for group_name in PROTEIN_GROUPS:
-            if group_name in group:
+            if group_name in group: # o alimento tem que ser do grupo proteinas 
                 return "Proteínas"
 
     # Regra 3: o que vence decide a categoria
@@ -37,32 +38,16 @@ def classify(food):
     return "Gorduras"
 
 
-def build_tree(foods):
-    # Cria a árvore: Alimentação → categoria → grupo TACO → alimento.
-    root = Node("Alimentação")
+def build_tree(foods):  # Monta a árvore de 4 níveis: Alimentação → categoria → grupo TACO → alimento.
+    root = Node("Alimentação") #cria a primeira caixa da arvore -> a raiz 
 
-    for food in foods:
-        category = classify(food)
-
+    for food in foods: # passa pelos 591 alimentos
+        category = classify(food) #descobre a categoria 
+        
+        # cria a caixa do alimento com os nomes dos nutrientes e coloca dentro do grupo
         category_node = root.get_or_create_child(category)
         group_node = category_node.get_or_create_child(food["group"])
         group_node.add_child(Node(food["name"], data=food))
+        # cria a caixa do alimento com os nomes dos nutrientes e coloca dentro do grupo 
 
     return root
-
-
-# Teste rápido: só roda quando você executa ESTE arquivo
-if __name__ == "__main__":
-    foods = load_foods()
-    root = build_tree(foods)
-
-    overall = 0
-    for category in root.children:
-        amount = 0
-        for group in category.children:
-            amount += len(group.children)
-        overall += amount
-        print(category.name, "→", amount, "alimentos em",
-              len(category.children), "grupos")
-
-    print("Total na árvore:", overall)    # deve mostrar 591

@@ -4,15 +4,15 @@ class Node:
         self.data = data        # dicionário do alimento (só nas folhas)
         self.children = []      # começa sem filhos
 
-    def add_child(self, child):
+    def add_child(self, child): #adicionar alimentos(filhos) ao nó
         self.children.append(child)
         return child
 
-    def is_leaf(self):
+    def is_leaf(self): # se o nó for alimento vai devolver true 
         # é folha quando guarda um alimento
         return self.data is not None
 
-    def get_or_create_child(self, name):
+    def get_or_create_child(self, name): #vai pegar ou criar um novo filho
         # procura um filho com esse nome
         for child in self.children:
             if child.name == name:
@@ -20,18 +20,3 @@ class Node:
         # se não achou, cria um novo e adiciona
         new_node = Node(name)
         return self.add_child(new_node)
-
-
-# Teste rápido: só roda quando você executa ESTE arquivo
-if __name__ == "__main__":
-    root = Node("Alimentação")
-
-    proteins = root.get_or_create_child("Proteínas")
-    again = root.get_or_create_child("Proteínas")
-
-    print("Filhos da raiz:", len(root.children))       # deve mostrar 1
-    print("É o mesmo nó?", proteins is again)           # deve mostrar True
-
-    chicken = proteins.add_child(Node("Frango", data={"name": "Frango"}))
-    print("Proteínas é folha?", proteins.is_leaf())     # deve mostrar False
-    print("Frango é folha?", chicken.is_leaf())         # deve mostrar True

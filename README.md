@@ -26,14 +26,6 @@ mostrados na tela, os comentários e as docstrings estão em português.
 
 ## Como rodar
 
-Requisitos: **Python 3.10 ou mais recente**.
-
-Instale as dependências (só uma vez):
-
-```
-python -m pip install -r requirements.txt
-```
-
 ### Versão on-line (GitHub Pages)
 
 Acesse: **https://giuliana02.github.io/montador_de_pratos/**
@@ -43,15 +35,9 @@ dentro do navegador: a árvore, a busca recursiva, a classificação e o
 cálculo do prato são os mesmos arquivos da pasta `src`. Na primeira visita,
 o carregamento leva alguns segundos.
 
-### Versão com interface no seu computador (Flask)
-
-```
-python web.py
-```
-
-Depois abra no navegador: **http://127.0.0.1:5000**
-
 ### Versão no terminal
+
+Requisito: **Python 3.10 ou mais recente** (não precisa instalar nenhuma biblioteca).
 
 ```
 python main.py
@@ -71,24 +57,10 @@ Exemplo de uso:
 
 ---
 
-## Como rodar os testes
-
-Instale o pytest (só uma vez):
-
-Rode os testes:
-
-```
-python -m pytest tests -v
-```
-
-O resultado esperado é `21 passed`.
-
----
-
 ## Estrutura do projeto
 
 ```
-montado_pratos/
+montador_de_pratos/
 ├── data/
 │   ├── foods.json          # os alimentos da TACO
 │   └── food_photos.json    # a foto de cada alimento
@@ -100,18 +72,13 @@ montado_pratos/
 │   ├── plate.py            # classe Plate: soma os nutrientes do prato
 │   ├── measures.py         # medidas caseiras (1 ovo ≈ 50 g)
 │   └── drawing.py          # desenho do prato com as fotos
-├── templates/              # as páginas HTML do site
 ├── static/style.css        # cores, fontes e layout do site
-├── tests/
-│   ├── conftest.py         # configuração do pytest
-│   ├── test_project.py     # 16 testes da lógica
-│   └── test_web.py         # 5 testes do site
 ├── index.html              # página do GitHub Pages (PyScript)
 ├── app.py                  # Python que monta as páginas dentro do navegador
 ├── pyscript.toml           # arquivos que o PyScript carrega (src e data)
-├── web.py                  # o site (Flask): liga o HTML ao código Python
 ├── main.py                 # menu interativo no terminal
-├── requirements.txt
+├── .nojekyll               # avisa o GitHub Pages para servir os arquivos como estão
+├── .gitignore
 └── README.md
 ```
 
@@ -155,14 +122,6 @@ Por isso elas funcionam com qualquer quantidade de níveis.
 3. Os demais: vence o macronutriente que mais fornece calorias
    (proteína × 4, carboidrato × 4, gordura × 9 kcal por grama).
 4. Alimentos sem nenhum macronutriente (ex.: sal) → **Outros**.
-
-### O site (Flask)
-
-O `web.py` usa a biblioteca Flask para transformar o programa num site que roda
-no seu computador. Ele **não refaz nada**: chama as mesmas funções da pasta
-`src` (a árvore, a busca recursiva e a classe `Plate`). A navegação pelas
-categorias usa a função recursiva `find_by_path`, que desce a árvore seguindo
-o caminho da página (por exemplo, `/categorias/Fibras/Frutas e derivados`).
 
 ### O cálculo do prato
 
