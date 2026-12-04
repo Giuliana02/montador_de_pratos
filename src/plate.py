@@ -25,12 +25,10 @@ class Plate:
         self.name = name          # nome do prato
         self.items = []           # lista de pares (alimento, gramas)
 
-    def add(self, food, grams):
-        """Coloca um alimento no prato com a quantidade em gramas."""
+    def add(self, food, grams): #Coloca um alimento no prato com a quantidade em gramas.
         self.items.append((food, grams))   #tuplas
 
-    def total(self, key):
-        """Soma um nutriente de todos os itens do prato."""
+    def total(self, key): #Soma um nutriente de todos os itens do prato.
         result = 0.0
         for food, grams in self.items:
             result += amount(food, grams, key)
@@ -51,7 +49,7 @@ class Plate:
             "Gordura": fat_kcal / total * 100,
         }
 
-    def missing_categories(self): #classificar os tens e falar oque falta 
+    def missing_categories(self): #classificar os itens e falar oque falta 
         present = []
         for food, grams in self.items:
             present.append(classify(food))
